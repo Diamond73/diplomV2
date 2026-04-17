@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "action_interfaces/action/Messages_Result",
+      "fields": [
+        {
+          "name": "action",
+          "type": {
+            "type_id": 59,
+            "capacity": 6,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "action_interfaces/action/Messages_Result",
+      "hash_string": "RIHS01_b17328377ea6db6dc98950cae1a3c0972ebb2914cad53a379ce0f29e563ca86c"
+    }
+  ]
+}

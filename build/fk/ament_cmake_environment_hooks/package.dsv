@@ -1,0 +1,4 @@
+source;share/fk/local_setup.bash
+source;share/fk/local_setup.dsv
+source;share/fk/local_setup.sh
+source;share/fk/local_setup.zsh

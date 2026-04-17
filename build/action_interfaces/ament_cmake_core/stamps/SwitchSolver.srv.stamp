@@ -1,0 +1,9 @@
+# Запрос
+int16 type
+string package_name
+string executable_name
+---
+# Ответ
+bool success
+string message
+string active_solver

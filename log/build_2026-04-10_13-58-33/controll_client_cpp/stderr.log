@@ -1,0 +1,7 @@
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:14:10:[m[K [01;31m[Kfatal error: [m[Kstd_msgs/msg: No such file or directory
+   14 | #include [01;31m[K"std_msgs/msg"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/controll-client.dir/build.make:76: CMakeFiles/controll-client.dir/src/controll-client.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/controll-client.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

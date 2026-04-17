@@ -1,0 +1,23 @@
+[ 50%] Built target test_solver
+[ 75%] [32mBuilding CXX object CMakeFiles/ik_6dof_analitic.dir/src/ik_6dof_analitic.cpp.o[0m
+[100%] [32m[1mLinking CXX executable ik_6dof_analitic[0m
+[100%] Built target ik_6dof_analitic
+-- Install configuration: ""
+-- Installing: /workspace/NewManArch/install/ik/lib/ik/ik_6dof_analitic
+-- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/ik/lib/ik/ik_6dof_analitic" to ""
+-- Up-to-date: /workspace/NewManArch/install/ik/lib/ik/test_solver
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ament_index/resource_index/package_run_dependencies/ik
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ament_index/resource_index/parent_prefix_path/ik
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ik/environment/ament_prefix_path.sh
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ik/environment/ament_prefix_path.dsv
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ik/environment/path.sh
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ik/environment/path.dsv
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ik/local_setup.bash
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ik/local_setup.sh
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ik/local_setup.zsh
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ik/local_setup.dsv
+-- Installing: /workspace/NewManArch/install/ik/share/ik/package.dsv
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ament_index/resource_index/packages/ik
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ik/cmake/ikConfig.cmake
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ik/cmake/ikConfig-version.cmake
+-- Up-to-date: /workspace/NewManArch/install/ik/share/ik/package.xml

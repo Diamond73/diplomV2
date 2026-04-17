@@ -1,0 +1,96 @@
+[0.000000] (-) TimerEvent: {}
+[0.000480] (-) JobUnselected: {'identifier': 'action_interfaces'}
+[0.000655] (-) JobUnselected: {'identifier': 'controll_client_cpp'}
+[0.000679] (main_server_cpp) JobQueued: {'identifier': 'main_server_cpp', 'dependencies': OrderedDict({'action_interfaces': '/workspace/NewManArch/install/action_interfaces'})}
+[0.001057] (main_server_cpp) JobStarted: {'identifier': 'main_server_cpp'}
+[0.016270] (main_server_cpp) JobProgress: {'identifier': 'main_server_cpp', 'progress': 'cmake'}
+[0.017342] (main_server_cpp) Command: {'cmd': ['/usr/bin/cmake', '/workspace/NewManArch/src/main_server_cpp', '-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DCMAKE_INSTALL_PREFIX=/workspace/NewManArch/install/main_server_cpp'], 'cwd': '/workspace/NewManArch/build/main_server_cpp', 'env': OrderedDict({'HOSTNAME': '64813fd68ac0', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspace/NewManArch/install/action_interfaces/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/workspace/NewManArch/src', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/NewManArch/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/NewManArch/build/main_server_cpp', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/NewManArch/install/action_interfaces'}), 'shell': False}
+[0.100154] (-) TimerEvent: {}
+[0.112040] (main_server_cpp) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.197268] (main_server_cpp) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.200244] (-) TimerEvent: {}
+[0.223991] (main_server_cpp) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.300398] (-) TimerEvent: {}
+[0.344258] (main_server_cpp) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.359903] (main_server_cpp) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.360254] (main_server_cpp) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.360608] (main_server_cpp) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.372841] (main_server_cpp) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.400601] (-) TimerEvent: {}
+[0.500999] (-) TimerEvent: {}
+[0.503504] (main_server_cpp) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.520469] (main_server_cpp) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.520835] (main_server_cpp) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.521763] (main_server_cpp) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.524713] (main_server_cpp) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.601189] (-) TimerEvent: {}
+[0.672805] (main_server_cpp) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.701413] (-) TimerEvent: {}
+[0.801830] (-) TimerEvent: {}
+[0.815237] (main_server_cpp) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.861840] (main_server_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.876952] (main_server_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.894560] (main_server_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.902049] (-) TimerEvent: {}
+[0.917060] (main_server_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.002284] (-) TimerEvent: {}
+[1.012669] (main_server_cpp) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.016092] (main_server_cpp) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.102444] (-) TimerEvent: {}
+[1.104702] (main_server_cpp) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[1.128228] (main_server_cpp) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[1.160418] (main_server_cpp) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.202633] (-) TimerEvent: {}
+[1.253924] (main_server_cpp) StdoutLine: {'line': b'-- Found action_msgs: 2.0.3 (/opt/ros/jazzy/share/action_msgs/cmake)\n'}
+[1.293333] (main_server_cpp) StdoutLine: {'line': b'-- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)\n'}
+[1.302867] (-) TimerEvent: {}
+[1.306820] (main_server_cpp) StdoutLine: {'line': b'-- Found action_interfaces: 0.0.0 (/workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake)\n'}
+[1.335177] (main_server_cpp) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.403065] (-) TimerEvent: {}
+[1.425616] (main_server_cpp) StderrLine: {'line': b"Error parsing '/workspace/NewManArch/src/main_server_cpp/package.xml':\n"}
+[1.426000] (main_server_cpp) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[1.426167] (main_server_cpp) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 610, in parse_package_string\n'}
+[1.463069] (main_server_cpp) StderrLine: {'line': b'    root = dom.parseString(data)\n'}
+[1.463511] (main_server_cpp) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^\n'}
+[1.463720] (main_server_cpp) StderrLine: {'line': b'  File "/usr/lib/python3.12/xml/dom/minidom.py", line 1995, in parseString\n'}
+[1.466133] (main_server_cpp) StderrLine: {'line': b'    return expatbuilder.parseString(string)\n'}
+[1.466532] (main_server_cpp) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[1.466725] (main_server_cpp) StderrLine: {'line': b'  File "/usr/lib/python3.12/xml/dom/expatbuilder.py", line 922, in parseString\n'}
+[1.467309] (main_server_cpp) StderrLine: {'line': b'    return builder.parseString(string)\n'}
+[1.467802] (main_server_cpp) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[1.468053] (main_server_cpp) StderrLine: {'line': b'  File "/usr/lib/python3.12/xml/dom/expatbuilder.py", line 220, in parseString\n'}
+[1.468239] (main_server_cpp) StderrLine: {'line': b'    parser.Parse(string, True)\n'}
+[1.468403] (main_server_cpp) StderrLine: {'line': b'xml.parsers.expat.ExpatError: mismatched tag: line 13, column 27\n'}
+[1.468562] (main_server_cpp) StderrLine: {'line': b'\n'}
+[1.468717] (main_server_cpp) StderrLine: {'line': b'During handling of the above exception, another exception occurred:\n'}
+[1.468882] (main_server_cpp) StderrLine: {'line': b'\n'}
+[1.469050] (main_server_cpp) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[1.469222] (main_server_cpp) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>\n'}
+[1.469372] (main_server_cpp) StderrLine: {'line': b'    main()\n'}
+[1.469514] (main_server_cpp) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main\n'}
+[1.469660] (main_server_cpp) StderrLine: {'line': b'    raise e\n'}
+[1.469802] (main_server_cpp) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main\n'}
+[1.469964] (main_server_cpp) StderrLine: {'line': b'    package = parse_package_string(\n'}
+[1.470112] (main_server_cpp) StderrLine: {'line': b'              ^^^^^^^^^^^^^^^^^^^^^\n'}
+[1.470257] (main_server_cpp) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 612, in parse_package_string\n'}
+[1.470402] (main_server_cpp) StderrLine: {'line': b"    raise InvalidPackage('The manifest contains invalid XML:\\n%s' % ex, filename)\n"}
+[1.470546] (main_server_cpp) StderrLine: {'line': b"catkin_pkg.package.InvalidPackage: Error(s) in package '/workspace/NewManArch/src/main_server_cpp/package.xml':\n"}
+[1.470705] (main_server_cpp) StderrLine: {'line': b'The manifest contains invalid XML:\n'}
+[1.470862] (main_server_cpp) StderrLine: {'line': b'mismatched tag: line 13, column 27\n'}
+[1.488774] (main_server_cpp) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[1.489271] (main_server_cpp) StderrLine: {'line': b'  execute_process(/usr/bin/python3\n'}
+[1.489362] (main_server_cpp) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[1.489435] (main_server_cpp) StderrLine: {'line': b'  /workspace/NewManArch/src/main_server_cpp/package.xml\n'}
+[1.489501] (main_server_cpp) StderrLine: {'line': b'  /workspace/NewManArch/build/main_server_cpp/ament_cmake_core/package.cmake)\n'}
+[1.489563] (main_server_cpp) StderrLine: {'line': b'  returned error code 1\n'}
+[1.489627] (main_server_cpp) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.489689] (main_server_cpp) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[1.489753] (main_server_cpp) StderrLine: {'line': b'  /opt/ros/jazzy/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)\n'}
+[1.489830] (main_server_cpp) StderrLine: {'line': b'  CMakeLists.txt:26 (ament_lint_auto_find_test_dependencies)\n'}
+[1.489908] (main_server_cpp) StderrLine: {'line': b'\n'}
+[1.489976] (main_server_cpp) StderrLine: {'line': b'\x1b[0m\n'}
+[1.490040] (main_server_cpp) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.499446] (main_server_cpp) CommandEnded: {'returncode': 1}
+[1.500246] (main_server_cpp) JobEnded: {'identifier': 'main_server_cpp', 'rc': 1}
+[1.503227] (-) TimerEvent: {}
+[1.511142] (-) EventReactorShutdown: {}

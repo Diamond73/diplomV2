@@ -1,0 +1,10 @@
+/workspace/NewManArch/build/controll_client_cpp/CMakeFiles/uninstall.dir
+/workspace/NewManArch/build/controll_client_cpp/CMakeFiles/controll_client_cpp_uninstall.dir
+/workspace/NewManArch/build/controll_client_cpp/CMakeFiles/controll-client.dir
+/workspace/NewManArch/build/controll_client_cpp/CMakeFiles/test.dir
+/workspace/NewManArch/build/controll_client_cpp/CMakeFiles/edit_cache.dir
+/workspace/NewManArch/build/controll_client_cpp/CMakeFiles/rebuild_cache.dir
+/workspace/NewManArch/build/controll_client_cpp/CMakeFiles/list_install_components.dir
+/workspace/NewManArch/build/controll_client_cpp/CMakeFiles/install.dir
+/workspace/NewManArch/build/controll_client_cpp/CMakeFiles/install/local.dir
+/workspace/NewManArch/build/controll_client_cpp/CMakeFiles/install/strip.dir

@@ -1,0 +1,2 @@
+Invoking command in '/workspace/NewManArch/build/manager': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/manager -- -j16 -l16
+Invoked command in '/workspace/NewManArch/build/manager' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/manager -- -j16 -l16

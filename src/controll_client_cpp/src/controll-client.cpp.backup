@@ -1,0 +1,115 @@
+#include "action_interfaces/action/messages.hpp"
+#include "rclcpp/rclcpp.hpp"
+#include "rclcpp_action/rclcpp_action.hpp"
+#include "std_msgs/msg/int16.hpp"
+#include <cstdint>
+#include <memory>
+#include <rclcpp/logger.hpp>
+#include <rclcpp/logging.hpp>
+#include <rclcpp/node.hpp>
+#include <rclcpp/subscription_base.hpp>
+#include <rclcpp/timer.hpp>
+#include <rclcpp/utilities.hpp>
+#include <rclcpp_action/client.hpp>
+#include <rclcpp_action/create_client.hpp>
+#include <sstream>
+#include <unordered_map>
+class controllClient : public rclcpp::Node {
+private:
+  using action_t = action_interfaces::action::Messages;
+  rclcpp_action::Client<action_t>::SharedPtr client_;
+  rclcpp::Subscription<std_msgs::msg::Int16>::SharedPtr sub_;
+  // rclcpp::TimerBase::SharedPtr timer_;
+  std::unordered_map<int16_t, int16_t> commandPalets;
+  std::string ik_packet;
+  std::string ik_solver;
+
+public:
+    controllClient() : Node("controllClient") {
+
+    sub_ = this->create_subscription<std_msgs::msg::Int16>(
+        "manipulator_cmd", 10,
+        std::bind(&controllClient::send_goal, this, std::placeholders::_1));
+
+    client_ = rclcpp_action::create_client<action_t>(this, "solver");
+
+    commandPalets = {{'a', 0}, {'z', 1}, {'s', 2},
+                     {'x', 3}, {'d', 4}, {'c', 5}};
+    ik_packet = "ik";
+    ik_solver= "ik_6dof_analitic";
+  }
+
+  void send_goal(const std_msgs::msg::Int16 messag) {
+    using namespace std::placeholders;
+    if (!client_->wait_for_action_server(std::chrono::seconds(1))) {
+      RCLCPP_ERROR(this->get_logger(), "ERROR SERVER IS NOT AVAILABLE");
+      rclcpp::shutdown();
+      return;
+    }
+
+    auto goal_msg = action_t::Goal();
+
+    if (commandPalets.find(messag.data) != commandPalets.end()) {
+      goal_msg.command = (int)commandPalets[messag.data];
+      goal_msg.solv_pack = ik_packet;
+      goal_msg.solv_node = ik_solver;
+    }
+    else
+      RCLCPP_INFO(this->get_logger(), "NO COMMAND");
+
+    RCLCPP_INFO(this->get_logger(), "SEND COMMAND %d", goal_msg.command);
+
+    rclcpp_action::Client<action_t>::SendGoalOptions send_goal_options;
+    send_goal_options.goal_response_callback =
+        [this](std::shared_ptr<rclcpp_action::ClientGoalHandle<action_t>>
+                   goal_handle) {
+          if (!goal_handle) {
+            RCLCPP_ERROR(this->get_logger(), "ERROR");
+          } else {
+            RCLCPP_INFO(this->get_logger(), "Goal accepted");
+          }
+        };
+
+    send_goal_options.feedback_callback =
+        [this](std::shared_ptr<rclcpp_action::ClientGoalHandle<action_t>>
+                   goal_handle,
+               const std::shared_ptr<const action_t::Feedback> feedback) {
+          std::ostringstream uuid_str;
+          const auto &goal_id = goal_handle->get_goal_id();
+          for (const auto &byte : goal_id) {
+            uuid_str << std::hex << static_cast<int>(byte);
+          }
+          RCLCPP_INFO(this->get_logger(), "UUID %s", uuid_str.str().c_str());
+          RCLCPP_INFO(this->get_logger(), "feedback %d", feedback->error);
+        };
+
+    send_goal_options.result_callback =
+        [this](const rclcpp_action::ClientGoalHandle<action_t>::WrappedResult
+                   &result) {
+          switch (result.code) {
+          case rclcpp_action::ResultCode::SUCCEEDED:
+            RCLCPP_INFO(this->get_logger(), "res %f", result.result->action[0]);
+            break;
+          case rclcpp_action::ResultCode::ABORTED:
+            RCLCPP_ERROR(this->get_logger(), "ABORTED");
+            break;
+          case rclcpp_action::ResultCode::CANCELED:
+            RCLCPP_ERROR(this->get_logger(), "CANCEL");
+            break;
+          default:
+            RCLCPP_ERROR(this->get_logger(), "I don't know");
+            break;
+          }
+          // rclcpp::shutdown();
+        };
+
+    client_->async_send_goal(goal_msg, send_goal_options);
+  }
+};
+
+int main(int argc, char **argv) {
+  rclcpp::init(argc, argv);
+  rclcpp::spin(std::make_shared<controllClient>());
+  rclcpp::shutdown();
+  return 0;
+}

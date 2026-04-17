@@ -1,0 +1,130 @@
+[0.000000] (-) TimerEvent: {}
+[0.000328] (-) JobUnselected: {'identifier': 'action_interfaces'}
+[0.000471] (-) JobUnselected: {'identifier': 'controll_client_cpp'}
+[0.000628] (-) JobUnselected: {'identifier': 'controller'}
+[0.000672] (-) JobUnselected: {'identifier': 'main_server_cpp'}
+[0.000720] (manager) JobQueued: {'identifier': 'manager', 'dependencies': OrderedDict({'action_interfaces': '/workspace/NewManArch/install/action_interfaces'})}
+[0.000774] (manager) JobStarted: {'identifier': 'manager'}
+[0.023595] (manager) JobProgress: {'identifier': 'manager', 'progress': 'cmake'}
+[0.026085] (manager) JobProgress: {'identifier': 'manager', 'progress': 'build'}
+[0.026573] (manager) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspace/NewManArch/build/manager', '--', '-j16', '-l16'], 'cwd': '/workspace/NewManArch/build/manager', 'env': OrderedDict({'HOSTNAME': '43e4f7c58707', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspace/NewManArch/install/action_interfaces/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/workspace/NewManArch/src', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/NewManArch/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/NewManArch/build/manager', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy'}), 'shell': False}
+[0.077638] (manager) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.098728] (-) TimerEvent: {}
+[0.199346] (-) TimerEvent: {}
+[0.299975] (-) TimerEvent: {}
+[0.400483] (-) TimerEvent: {}
+[0.438016] (manager) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.481416] (manager) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.497098] (manager) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.500679] (-) TimerEvent: {}
+[0.518747] (manager) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.543517] (manager) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.600889] (-) TimerEvent: {}
+[0.652817] (manager) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.654971] (manager) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.701023] (-) TimerEvent: {}
+[0.752914] (manager) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.801230] (-) TimerEvent: {}
+[0.858782] (manager) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.875192] (manager) StdoutLine: {'line': b'-- Found action_interfaces: 0.0.0 (/workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake)\n'}
+[0.901418] (-) TimerEvent: {}
+[0.952781] (manager) StdoutLine: {'line': b'-- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)\n'}
+[1.001810] (-) TimerEvent: {}
+[1.010039] (manager) StdoutLine: {'line': b'-- Found lifecycle_msgs: 2.0.3 (/opt/ros/jazzy/share/lifecycle_msgs/cmake)\n'}
+[1.049465] (manager) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.101973] (-) TimerEvent: {}
+[1.189278] (manager) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.189904] (manager) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/workspace/NewManArch/src/manager/include>\n'}
+[1.190191] (manager) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.190926] (manager) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.192512] (manager) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.192774] (manager) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.193203] (manager) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.194988] (manager) StdoutLine: {'line': b'-- Configuring done (1.1s)\n'}
+[1.202164] (-) TimerEvent: {}
+[1.218304] (manager) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.225448] (manager) StdoutLine: {'line': b'-- Build files have been written to: /workspace/NewManArch/build/manager\n'}
+[1.278698] (manager) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/manager.dir/src/manager.cpp.o\x1b[0m\n'}
+[1.302353] (-) TimerEvent: {}
+[1.402722] (-) TimerEvent: {}
+[1.503102] (-) TimerEvent: {}
+[1.603627] (-) TimerEvent: {}
+[1.704214] (-) TimerEvent: {}
+[1.804641] (-) TimerEvent: {}
+[1.905025] (-) TimerEvent: {}
+[2.005435] (-) TimerEvent: {}
+[2.105834] (-) TimerEvent: {}
+[2.206250] (-) TimerEvent: {}
+[2.306677] (-) TimerEvent: {}
+[2.407093] (-) TimerEvent: {}
+[2.507593] (-) TimerEvent: {}
+[2.608087] (-) TimerEvent: {}
+[2.708477] (-) TimerEvent: {}
+[2.808876] (-) TimerEvent: {}
+[2.909285] (-) TimerEvent: {}
+[3.009745] (-) TimerEvent: {}
+[3.110158] (-) TimerEvent: {}
+[3.210562] (-) TimerEvent: {}
+[3.310908] (-) TimerEvent: {}
+[3.411302] (-) TimerEvent: {}
+[3.511677] (-) TimerEvent: {}
+[3.612114] (-) TimerEvent: {}
+[3.712540] (-) TimerEvent: {}
+[3.812899] (-) TimerEvent: {}
+[3.913298] (-) TimerEvent: {}
+[4.013734] (-) TimerEvent: {}
+[4.114156] (-) TimerEvent: {}
+[4.214553] (-) TimerEvent: {}
+[4.267462] (manager) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/manager/src/manager.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Krclcpp_action::GoalResponse manager::\x1b[01;32m\x1b[Khandle_goal\x1b[m\x1b[K(const rclcpp_action::GoalUUID&, std::shared_ptr<action_interfaces::action::Messages2_Goal_<std::allocator<void> > >)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.267729] (manager) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/manager/src/manager.cpp:17:124:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kgoal\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[4.267814] (manager) StderrLine: {'line': b'   17 |     rclcpp_action::GoalResponse handle_goal(const rclcpp_action::GoalUUID &uuid, \x1b[01;35m\x1b[Kconst std::shared_ptr<message_type::Goal> goal\x1b[m\x1b[K){\n'}
+[4.267886] (manager) StderrLine: {'line': b'      |                                                                                  \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[4.269387] (manager) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/manager/src/manager.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[01;32m\x1b[K main\x1b[m\x1b[K(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.269556] (manager) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/manager/src/manager.cpp:32:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kargc\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[4.269633] (manager) StderrLine: {'line': b'   32 | int main(\x1b[01;35m\x1b[Kint argc\x1b[m\x1b[K, char ** argv)\n'}
+[4.269702] (manager) StderrLine: {'line': b'      |          \x1b[01;35m\x1b[K~~~~^~~~\x1b[m\x1b[K\n'}
+[4.269766] (manager) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/manager/src/manager.cpp:32:28:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kargv\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[4.269833] (manager) StderrLine: {'line': b'   32 | int main(int argc, \x1b[01;35m\x1b[Kchar ** argv\x1b[m\x1b[K)\n'}
+[4.269895] (manager) StderrLine: {'line': b'      |                    \x1b[01;35m\x1b[K~~~~~~~~^~~~\x1b[m\x1b[K\n'}
+[4.314736] (-) TimerEvent: {}
+[4.415100] (-) TimerEvent: {}
+[4.515526] (-) TimerEvent: {}
+[4.615998] (-) TimerEvent: {}
+[4.716421] (-) TimerEvent: {}
+[4.816736] (-) TimerEvent: {}
+[4.917108] (-) TimerEvent: {}
+[5.017499] (-) TimerEvent: {}
+[5.117893] (-) TimerEvent: {}
+[5.211434] (manager) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable manager\x1b[0m\n'}
+[5.218080] (-) TimerEvent: {}
+[5.318347] (-) TimerEvent: {}
+[5.418940] (-) TimerEvent: {}
+[5.519324] (-) TimerEvent: {}
+[5.619707] (-) TimerEvent: {}
+[5.711704] (manager) StdoutLine: {'line': b'[100%] Built target manager\n'}
+[5.719889] (-) TimerEvent: {}
+[5.755114] (manager) CommandEnded: {'returncode': 0}
+[5.756422] (manager) JobProgress: {'identifier': 'manager', 'progress': 'install'}
+[5.771091] (manager) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspace/NewManArch/build/manager'], 'cwd': '/workspace/NewManArch/build/manager', 'env': OrderedDict({'HOSTNAME': '43e4f7c58707', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspace/NewManArch/install/action_interfaces/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/workspace/NewManArch/src', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/NewManArch/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/NewManArch/build/manager', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy'}), 'shell': False}
+[5.786190] (manager) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.801057] (manager) StdoutLine: {'line': b'-- Installing: /workspace/NewManArch/install/manager/lib/manager/manager\n'}
+[5.802100] (manager) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/manager/lib/manager/manager" to ""\n'}
+[5.802536] (manager) StdoutLine: {'line': b'-- Installing: /workspace/NewManArch/install/manager/share/ament_index/resource_index/package_run_dependencies/manager\n'}
+[5.802999] (manager) StdoutLine: {'line': b'-- Installing: /workspace/NewManArch/install/manager/share/ament_index/resource_index/parent_prefix_path/manager\n'}
+[5.803351] (manager) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/manager/share/manager/environment/ament_prefix_path.sh\n'}
+[5.803559] (manager) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/manager/share/manager/environment/ament_prefix_path.dsv\n'}
+[5.804253] (manager) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/manager/share/manager/environment/path.sh\n'}
+[5.804568] (manager) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/manager/share/manager/environment/path.dsv\n'}
+[5.804730] (manager) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/manager/share/manager/local_setup.bash\n'}
+[5.804854] (manager) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/manager/share/manager/local_setup.sh\n'}
+[5.804976] (manager) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/manager/share/manager/local_setup.zsh\n'}
+[5.805086] (manager) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/manager/share/manager/local_setup.dsv\n'}
+[5.805203] (manager) StdoutLine: {'line': b'-- Installing: /workspace/NewManArch/install/manager/share/manager/package.dsv\n'}
+[5.805314] (manager) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/manager/share/ament_index/resource_index/packages/manager\n'}
+[5.805434] (manager) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/manager/share/manager/cmake/managerConfig.cmake\n'}
+[5.805539] (manager) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/manager/share/manager/cmake/managerConfig-version.cmake\n'}
+[5.805643] (manager) StdoutLine: {'line': b'-- Installing: /workspace/NewManArch/install/manager/share/manager/package.xml\n'}
+[5.807742] (manager) CommandEnded: {'returncode': 0}
+[5.820671] (-) TimerEvent: {}
+[5.833702] (manager) JobEnded: {'identifier': 'manager', 'rc': 0}
+[5.835058] (-) EventReactorShutdown: {}

@@ -1,0 +1,10 @@
+[0.031s] Invoking command in '/workspace/NewManArch/build/main_server_cpp': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy PYTHONPATH=/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /workspace/NewManArch/build/main_server_cpp -- -j16 -l16
+[0.148s] [ 50%] [32mBuilding CXX object CMakeFiles/server_cpp.dir/src/server.cpp.o[0m
+[0.559s] [01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:17:10:[m[K [01;31m[Kfatal error: [m[Kstd_msgs/msg: No such file or directory
+[0.559s]    17 | #include [01;31m[K"std_msgs/msg"[m[K
+[0.559s]       |          [01;31m[K^~~~~~~~~~~~~~[m[K
+[0.560s] compilation terminated.
+[0.599s] gmake[2]: *** [CMakeFiles/server_cpp.dir/build.make:76: CMakeFiles/server_cpp.dir/src/server.cpp.o] Error 1
+[0.599s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/server_cpp.dir/all] Error 2
+[0.600s] gmake: *** [Makefile:146: all] Error 2
+[0.604s] Invoked command in '/workspace/NewManArch/build/main_server_cpp' returned '2': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy PYTHONPATH=/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /workspace/NewManArch/build/main_server_cpp -- -j16 -l16

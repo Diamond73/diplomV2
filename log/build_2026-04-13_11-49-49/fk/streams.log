@@ -1,0 +1,25 @@
+[0.023s] Invoking command in '/workspace/NewManArch/build/fk': /usr/bin/cmake --build /workspace/NewManArch/build/fk -- -j16 -l16
+[0.136s] [ 50%] [32mBuilding CXX object CMakeFiles/fk_matrix.dir/src/fk_matrix.cpp.o[0m
+[6.827s] [100%] [32m[1mLinking CXX executable fk_matrix[0m
+[7.139s] [100%] Built target fk_matrix
+[7.185s] Invoked command in '/workspace/NewManArch/build/fk' returned '0': /usr/bin/cmake --build /workspace/NewManArch/build/fk -- -j16 -l16
+[7.213s] Invoking command in '/workspace/NewManArch/build/fk': /usr/bin/cmake --install /workspace/NewManArch/build/fk
+[7.232s] -- Install configuration: ""
+[7.233s] -- Installing: /workspace/NewManArch/install/fk/lib/fk/fk_matrix
+[7.234s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/fk/lib/fk/fk_matrix" to ""
+[7.235s] -- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/package_run_dependencies/fk
+[7.236s] -- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/parent_prefix_path/fk
+[7.236s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.sh
+[7.237s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.dsv
+[7.237s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.sh
+[7.237s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.dsv
+[7.238s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.bash
+[7.238s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.sh
+[7.238s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.zsh
+[7.238s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.dsv
+[7.239s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/package.dsv
+[7.239s] -- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/packages/fk
+[7.240s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig.cmake
+[7.240s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig-version.cmake
+[7.240s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/package.xml
+[7.242s] Invoked command in '/workspace/NewManArch/build/fk' returned '0': /usr/bin/cmake --install /workspace/NewManArch/build/fk

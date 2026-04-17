@@ -1,0 +1,8 @@
+source;share/fk/hook/cmake_prefix_path.ps1
+source;share/fk/hook/cmake_prefix_path.dsv
+source;share/fk/hook/cmake_prefix_path.sh
+source;share/fk/local_setup.bash
+source;share/fk/local_setup.dsv
+source;share/fk/local_setup.ps1
+source;share/fk/local_setup.sh
+source;share/fk/local_setup.zsh

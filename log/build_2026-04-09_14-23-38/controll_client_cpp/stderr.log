@@ -1,0 +1,37 @@
+In file included from [01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:4[m[K:
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:[m[K In lambda function:
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:45:27:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp::get_logger[m[K’ is not a class member
+   45 |         RCLCPP_INFO(this->[01;31m[Krclcpp[m[K::get_logger(), "Goal accepted");
+      |                           [01;31m[K^~~~~~[m[K
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:45:27:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp::get_logger[m[K’ is not a class member
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:45:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   45 |         [01;31m[KRCLCPP_INFO[m[K(this->rclcpp::get_logger(), "Goal accepted");
+      |         [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K:
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:45:27:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp::get_logger[m[K’ is not a class member
+   45 |         RCLCPP_INFO(this->[01;31m[Krclcpp[m[K::get_logger(), "Goal accepted");
+      |                           [01;31m[K^~~~~~[m[K
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:45:27:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp::get_logger[m[K’ is not a class member
+   45 |         RCLCPP_INFO(this->[01;31m[Krclcpp[m[K::get_logger(), "Goal accepted");
+      |                           [01;31m[K^~~~~~[m[K
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:[m[K In lambda function:
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:55:31:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp::get_logger[m[K’ is not a class member
+   55 |             RCLCPP_INFO(this->[01;31m[Krclcpp[m[K::get_logger(), "UUID %s", uuid_str.str().c_str());
+      |                               [01;31m[K^~~~~~[m[K
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:55:31:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp::get_logger[m[K’ is not a class member
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:55:13:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   55 |             [01;31m[KRCLCPP_INFO[m[K(this->rclcpp::get_logger(), "UUID %s", uuid_str.str().c_str());
+      |             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:55:31:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp::get_logger[m[K’ is not a class member
+   55 |             RCLCPP_INFO(this->[01;31m[Krclcpp[m[K::get_logger(), "UUID %s", uuid_str.str().c_str());
+      |                               [01;31m[K^~~~~~[m[K
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:55:31:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp::get_logger[m[K’ is not a class member
+   55 |             RCLCPP_INFO(this->[01;31m[Krclcpp[m[K::get_logger(), "UUID %s", uuid_str.str().c_str());
+      |                               [01;31m[K^~~~~~[m[K
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:[m[K In lambda function:
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:59:12:[m[K [01;35m[Kwarning: [m[Kenumeration value ‘[01m[KUNKNOWN[m[K’ not handled in switch [[01;35m[K-Wswitch[m[K]
+   59 |     switch [01;35m[K([m[Kresult.code) {
+      |            [01;35m[K^[m[K
+gmake[2]: *** [CMakeFiles/controll-client.dir/build.make:76: CMakeFiles/controll-client.dir/src/controll-client.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/controll-client.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

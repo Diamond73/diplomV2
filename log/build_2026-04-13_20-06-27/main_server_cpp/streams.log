@@ -1,0 +1,33 @@
+[0.029s] Invoking command in '/workspace/NewManArch/build/main_server_cpp': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/ik:/workspace/NewManArch/install/fk:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager:/opt/ros/jazzy PYTHONPATH=/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/workspace/NewManArch/install/config_manager/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /workspace/NewManArch/build/main_server_cpp -- -j16 -l16
+[0.174s] [ 50%] [32mBuilding CXX object CMakeFiles/server_cpp.dir/src/server.cpp.o[0m
+[4.407s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.407s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[4.407s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[4.407s]                  from [01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:3[m[K:
+[4.407s] [01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:[m[K In member function ‘[01m[Kvoid server::[01;32m[KlistenerAngular[m[K(std_msgs::msg::Float64MultiArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[4.407s] [01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:112:45:[m[K [01;35m[Kwarning: [m[Ktoo many arguments for format [[01;35m[K-Wformat-extra-args[m[K]
+[4.408s]   112 |             RCLCPP_INFO(this->get_logger(), [01;35m[K"&lf"[m[K,msg->data[0]);
+[4.408s]       |                                             [01;35m[K^~~~~[m[K
+[16.609s] [100%] [32m[1mLinking CXX executable server_cpp[0m
+[17.267s] [100%] Built target server_cpp
+[17.312s] Invoked command in '/workspace/NewManArch/build/main_server_cpp' returned '0': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/ik:/workspace/NewManArch/install/fk:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager:/opt/ros/jazzy PYTHONPATH=/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/workspace/NewManArch/install/config_manager/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /workspace/NewManArch/build/main_server_cpp -- -j16 -l16
+[17.331s] Invoking command in '/workspace/NewManArch/build/main_server_cpp': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/ik:/workspace/NewManArch/install/fk:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager:/opt/ros/jazzy PYTHONPATH=/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/workspace/NewManArch/install/config_manager/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /workspace/NewManArch/build/main_server_cpp
+[17.348s] -- Install configuration: ""
+[17.348s] -- Installing: /workspace/NewManArch/install/main_server_cpp/lib/main_server_cpp/server_cpp
+[17.356s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/main_server_cpp/lib/main_server_cpp/server_cpp" to ""
+[17.357s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/ament_index/resource_index/package_run_dependencies/main_server_cpp
+[17.357s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/ament_index/resource_index/parent_prefix_path/main_server_cpp
+[17.357s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/environment/ament_prefix_path.sh
+[17.357s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/environment/ament_prefix_path.dsv
+[17.357s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/environment/path.sh
+[17.358s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/environment/path.dsv
+[17.358s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/local_setup.bash
+[17.358s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/local_setup.sh
+[17.358s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/local_setup.zsh
+[17.358s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/local_setup.dsv
+[17.358s] -- Installing: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/package.dsv
+[17.358s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/ament_index/resource_index/packages/main_server_cpp
+[17.359s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/cmake/main_server_cppConfig.cmake
+[17.359s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/cmake/main_server_cppConfig-version.cmake
+[17.359s] -- Up-to-date: /workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/package.xml
+[17.360s] Invoked command in '/workspace/NewManArch/build/main_server_cpp' returned '0': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/ik:/workspace/NewManArch/install/fk:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager:/opt/ros/jazzy PYTHONPATH=/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/workspace/NewManArch/install/config_manager/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /workspace/NewManArch/build/main_server_cpp

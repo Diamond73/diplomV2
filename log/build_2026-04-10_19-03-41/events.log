@@ -1,0 +1,97 @@
+[0.000000] (-) TimerEvent: {}
+[0.000134] (-) JobUnselected: {'identifier': 'controll_client_cpp'}
+[0.000168] (-) JobUnselected: {'identifier': 'controller'}
+[0.000189] (-) JobUnselected: {'identifier': 'main_server_cpp'}
+[0.000205] (-) JobUnselected: {'identifier': 'manager'}
+[0.000221] (action_interfaces) JobQueued: {'identifier': 'action_interfaces', 'dependencies': OrderedDict()}
+[0.000241] (action_interfaces) JobStarted: {'identifier': 'action_interfaces'}
+[0.015010] (action_interfaces) JobProgress: {'identifier': 'action_interfaces', 'progress': 'cmake'}
+[0.017642] (action_interfaces) JobProgress: {'identifier': 'action_interfaces', 'progress': 'build'}
+[0.017716] (action_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspace/NewManArch/build/action_interfaces', '--', '-j16', '-l16'], 'cwd': '/workspace/NewManArch/build/action_interfaces', 'env': OrderedDict({'HOSTNAME': 'a5fb196faa94', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib:/workspace/NewManArch/install/action_interfaces/lib', 'HOME': '/root', 'OLDPWD': '/workspace/NewManArch/src', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/NewManArch/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/action_interfaces', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/NewManArch/build/action_interfaces', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages:/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy'}), 'shell': False}
+[0.058935] (action_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099096] (-) TimerEvent: {}
+[0.199540] (-) TimerEvent: {}
+[0.217212] (action_interfaces) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.249710] (action_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.261029] (action_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.279276] (action_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.296282] (action_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.299659] (-) TimerEvent: {}
+[0.380934] (action_interfaces) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.382593] (action_interfaces) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.399860] (-) TimerEvent: {}
+[0.464720] (action_interfaces) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.500093] (-) TimerEvent: {}
+[0.550156] (action_interfaces) StdoutLine: {'line': b'-- Found action_msgs: 2.0.3 (/opt/ros/jazzy/share/action_msgs/cmake)\n'}
+[0.588462] (action_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.598256] (action_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.600248] (-) TimerEvent: {}
+[0.700592] (-) TimerEvent: {}
+[0.800971] (-) TimerEvent: {}
+[0.901313] (-) TimerEvent: {}
+[0.915437] (action_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[1.001553] (-) TimerEvent: {}
+[1.101913] (-) TimerEvent: {}
+[1.114472] (action_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.191418] (action_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.193468] (action_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[1.202147] (-) TimerEvent: {}
+[1.302555] (-) TimerEvent: {}
+[1.403010] (-) TimerEvent: {}
+[1.503475] (-) TimerEvent: {}
+[1.554755] (action_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[1.597371] (action_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.603691] (-) TimerEvent: {}
+[1.675261] (action_interfaces) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/jazzy/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:57 (message):\n'}
+[1.675547] (action_interfaces) StderrLine: {'line': b'  execute_process(/usr/bin/python3 -m rosidl_adapter --package-name\n'}
+[1.675680] (action_interfaces) StderrLine: {'line': b'  action_interfaces --arguments-file\n'}
+[1.675919] (action_interfaces) StderrLine: {'line': b'  /workspace/NewManArch/build/action_interfaces/rosidl_adapter__arguments__action_interfaces.json\n'}
+[1.676076] (action_interfaces) StderrLine: {'line': b'  --output-dir\n'}
+[1.676206] (action_interfaces) StderrLine: {'line': b'  /workspace/NewManArch/build/action_interfaces/rosidl_adapter/action_interfaces\n'}
+[1.676320] (action_interfaces) StderrLine: {'line': b'  --output-file\n'}
+[1.676428] (action_interfaces) StderrLine: {'line': b'  /workspace/NewManArch/build/action_interfaces/rosidl_adapter/action_interfaces.idls)\n'}
+[1.676534] (action_interfaces) StderrLine: {'line': b'  returned error code 1:\n'}
+[1.676640] (action_interfaces) StderrLine: {'line': b'\n'}
+[1.676759] (action_interfaces) StderrLine: {'line': b"  Error processing 'int32 errorNum' of\n"}
+[1.676865] (action_interfaces) StderrLine: {'line': b"  'action_interfaces/Messages2_Feedback': ''errorNum' is an invalid field\n"}
+[1.676979] (action_interfaces) StderrLine: {'line': b"  name.  It should have the pattern '^(?!.*__)(?!.*_$)[a-z][a-z0-9_]*$''\n"}
+[1.677092] (action_interfaces) StderrLine: {'line': b'\n'}
+[1.677203] (action_interfaces) StderrLine: {'line': b'  Traceback (most recent call last):\n'}
+[1.677307] (action_interfaces) StderrLine: {'line': b'\n'}
+[1.677412] (action_interfaces) StderrLine: {'line': b'    File "<frozen runpy>", line 198, in _run_module_as_main\n'}
+[1.677518] (action_interfaces) StderrLine: {'line': b'    File "<frozen runpy>", line 88, in _run_code\n'}
+[1.677623] (action_interfaces) StderrLine: {'line': b'    File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__main__.py", line 19, in <module>\n'}
+[1.677730] (action_interfaces) StderrLine: {'line': b'      sys.exit(main())\n'}
+[1.677839] (action_interfaces) StderrLine: {'line': b'               ^^^^^^\n'}
+[1.677949] (action_interfaces) StderrLine: {'line': b'    File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/main.py", line 53, in main\n'}
+[1.678068] (action_interfaces) StderrLine: {'line': b'      abs_idl_file = convert_to_idl(\n'}
+[1.678184] (action_interfaces) StderrLine: {'line': b'                     ^^^^^^^^^^^^^^^\n'}
+[1.678293] (action_interfaces) StderrLine: {'line': b'    File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__init__.py", line 29, in convert_to_idl\n'}
+[1.678403] (action_interfaces) StderrLine: {'line': b'      return convert_action_to_idl(\n'}
+[1.678512] (action_interfaces) StderrLine: {'line': b'             ^^^^^^^^^^^^^^^^^^^^^^\n'}
+[1.678621] (action_interfaces) StderrLine: {'line': b'    File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/action/__init__.py", line 28, in convert_action_to_idl\n'}
+[1.678731] (action_interfaces) StderrLine: {'line': b'      action = parse_action_string(package_name, input_file.stem, content)\n'}
+[1.678841] (action_interfaces) StderrLine: {'line': b'               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[1.678952] (action_interfaces) StderrLine: {'line': b'    File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/parser.py", line 907, in parse_action_string\n'}
+[1.679073] (action_interfaces) StderrLine: {'line': b'      feedback_message = parse_message_string(\n'}
+[1.679190] (action_interfaces) StderrLine: {'line': b'                         ^^^^^^^^^^^^^^^^^^^^^\n'}
+[1.679309] (action_interfaces) StderrLine: {'line': b'    File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/parser.py", line 520, in parse_message_string\n'}
+[1.679422] (action_interfaces) StderrLine: {'line': b'      fields.append(Field(\n'}
+[1.679533] (action_interfaces) StderrLine: {'line': b'                    ^^^^^^\n'}
+[1.679644] (action_interfaces) StderrLine: {'line': b'    File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/parser.py", line 355, in __init__\n'}
+[1.679754] (action_interfaces) StderrLine: {'line': b'      raise NameError(\n'}
+[1.679865] (action_interfaces) StderrLine: {'line': b'\n'}
+[1.679986] (action_interfaces) StderrLine: {'line': b"  NameError: 'errorNum' is an invalid field name.  It should have the pattern\n"}
+[1.680110] (action_interfaces) StderrLine: {'line': b"  '^(?!.*__)(?!.*_$)[a-z][a-z0-9_]*$'\n"}
+[1.680230] (action_interfaces) StderrLine: {'line': b'\n'}
+[1.680345] (action_interfaces) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.680461] (action_interfaces) StderrLine: {'line': b'  /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:132 (rosidl_adapt_interfaces)\n'}
+[1.680577] (action_interfaces) StderrLine: {'line': b'  CMakeLists.txt:18 (rosidl_generate_interfaces)\n'}
+[1.680695] (action_interfaces) StderrLine: {'line': b'\n'}
+[1.680813] (action_interfaces) StderrLine: {'line': b'\x1b[0m\n'}
+[1.680936] (action_interfaces) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.686264] (action_interfaces) StderrLine: {'line': b'gmake: *** [Makefile:815: cmake_check_build_system] Error 1\n'}
+[1.688997] (action_interfaces) CommandEnded: {'returncode': 2}
+[1.706165] (-) TimerEvent: {}
+[1.710544] (action_interfaces) JobEnded: {'identifier': 'action_interfaces', 'rc': 2}
+[1.721454] (-) EventReactorShutdown: {}

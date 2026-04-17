@@ -1,0 +1,242 @@
+[0.000000] (-) TimerEvent: {}
+[0.001445] (-) JobUnselected: {'identifier': 'action_interfaces'}
+[0.002537] (-) JobUnselected: {'identifier': 'config_manager'}
+[0.002661] (-) JobUnselected: {'identifier': 'controll_client_cpp'}
+[0.002708] (-) JobUnselected: {'identifier': 'controller'}
+[0.002742] (-) JobUnselected: {'identifier': 'ik'}
+[0.002774] (-) JobUnselected: {'identifier': 'main_server_cpp'}
+[0.002803] (-) JobUnselected: {'identifier': 'solver_manager'}
+[0.002845] (fk) JobQueued: {'identifier': 'fk', 'dependencies': OrderedDict()}
+[0.002892] (fk) JobStarted: {'identifier': 'fk'}
+[0.023132] (fk) JobProgress: {'identifier': 'fk', 'progress': 'cmake'}
+[0.055371] (fk) JobProgress: {'identifier': 'fk', 'progress': 'build'}
+[0.057330] (fk) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspace/NewManArch/build/fk', '--', '-j16', '-l16'], 'cwd': '/workspace/NewManArch/build/fk', 'env': OrderedDict({'HOSTNAME': 'd8c644890fe6', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspace/NewManArch/install/action_interfaces/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/workspace', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/NewManArch/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/ik:/workspace/NewManArch/install/fk:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/config_manager:/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/NewManArch/build/fk', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/workspace/NewManArch/install/config_manager/lib/python3.12/site-packages:/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/ik:/workspace/NewManArch/install/fk:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager:/opt/ros/jazzy'}), 'shell': False}
+[0.099265] (-) TimerEvent: {}
+[0.197051] (fk) StdoutLine: {'line': b'[ 50%] Built target fk_matrix\n'}
+[0.199346] (-) TimerEvent: {}
+[0.226577] (fk) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/fk_matrix2.dir/src/fk_matrix2.cpp.o\x1b[0m\n'}
+[0.299535] (-) TimerEvent: {}
+[0.400067] (-) TimerEvent: {}
+[0.500548] (-) TimerEvent: {}
+[0.601129] (-) TimerEvent: {}
+[0.701645] (-) TimerEvent: {}
+[0.802351] (-) TimerEvent: {}
+[0.903017] (-) TimerEvent: {}
+[1.003666] (-) TimerEvent: {}
+[1.104278] (-) TimerEvent: {}
+[1.204833] (-) TimerEvent: {}
+[1.305867] (-) TimerEvent: {}
+[1.408037] (-) TimerEvent: {}
+[1.509016] (-) TimerEvent: {}
+[1.610036] (-) TimerEvent: {}
+[1.710856] (-) TimerEvent: {}
+[1.811774] (-) TimerEvent: {}
+[1.913551] (-) TimerEvent: {}
+[2.014336] (-) TimerEvent: {}
+[2.115157] (-) TimerEvent: {}
+[2.216005] (-) TimerEvent: {}
+[2.317136] (-) TimerEvent: {}
+[2.418022] (-) TimerEvent: {}
+[2.518942] (-) TimerEvent: {}
+[2.619697] (-) TimerEvent: {}
+[2.720266] (-) TimerEvent: {}
+[2.820793] (-) TimerEvent: {}
+[2.921317] (-) TimerEvent: {}
+[3.021840] (-) TimerEvent: {}
+[3.122405] (-) TimerEvent: {}
+[3.222855] (-) TimerEvent: {}
+[3.323405] (-) TimerEvent: {}
+[3.423955] (-) TimerEvent: {}
+[3.524502] (-) TimerEvent: {}
+[3.625234] (-) TimerEvent: {}
+[3.725994] (-) TimerEvent: {}
+[3.826595] (-) TimerEvent: {}
+[3.927342] (-) TimerEvent: {}
+[4.028008] (-) TimerEvent: {}
+[4.128664] (-) TimerEvent: {}
+[4.229145] (-) TimerEvent: {}
+[4.329773] (-) TimerEvent: {}
+[4.430278] (-) TimerEvent: {}
+[4.530789] (-) TimerEvent: {}
+[4.631256] (-) TimerEvent: {}
+[4.731771] (-) TimerEvent: {}
+[4.832243] (-) TimerEvent: {}
+[4.932685] (-) TimerEvent: {}
+[5.033261] (-) TimerEvent: {}
+[5.133859] (-) TimerEvent: {}
+[5.234462] (-) TimerEvent: {}
+[5.334958] (-) TimerEvent: {}
+[5.435388] (-) TimerEvent: {}
+[5.535958] (-) TimerEvent: {}
+[5.636424] (-) TimerEvent: {}
+[5.736902] (-) TimerEvent: {}
+[5.837404] (-) TimerEvent: {}
+[5.937930] (-) TimerEvent: {}
+[6.038385] (-) TimerEvent: {}
+[6.139037] (-) TimerEvent: {}
+[6.239629] (-) TimerEvent: {}
+[6.340155] (-) TimerEvent: {}
+[6.440637] (-) TimerEvent: {}
+[6.541117] (-) TimerEvent: {}
+[6.641561] (-) TimerEvent: {}
+[6.742037] (-) TimerEvent: {}
+[6.842492] (-) TimerEvent: {}
+[6.942995] (-) TimerEvent: {}
+[7.043616] (-) TimerEvent: {}
+[7.144117] (-) TimerEvent: {}
+[7.244663] (-) TimerEvent: {}
+[7.345197] (-) TimerEvent: {}
+[7.445779] (-) TimerEvent: {}
+[7.546377] (-) TimerEvent: {}
+[7.646874] (-) TimerEvent: {}
+[7.747470] (-) TimerEvent: {}
+[7.848159] (-) TimerEvent: {}
+[7.948770] (-) TimerEvent: {}
+[8.049373] (-) TimerEvent: {}
+[8.149975] (-) TimerEvent: {}
+[8.250683] (-) TimerEvent: {}
+[8.351359] (-) TimerEvent: {}
+[8.452037] (-) TimerEvent: {}
+[8.552555] (-) TimerEvent: {}
+[8.653193] (-) TimerEvent: {}
+[8.753835] (-) TimerEvent: {}
+[8.854611] (-) TimerEvent: {}
+[8.955319] (-) TimerEvent: {}
+[9.056130] (-) TimerEvent: {}
+[9.156622] (-) TimerEvent: {}
+[9.257124] (-) TimerEvent: {}
+[9.357805] (-) TimerEvent: {}
+[9.458501] (-) TimerEvent: {}
+[9.559096] (-) TimerEvent: {}
+[9.659556] (-) TimerEvent: {}
+[9.760190] (-) TimerEvent: {}
+[9.860722] (-) TimerEvent: {}
+[9.961227] (-) TimerEvent: {}
+[10.061730] (-) TimerEvent: {}
+[10.162267] (-) TimerEvent: {}
+[10.262699] (-) TimerEvent: {}
+[10.363168] (-) TimerEvent: {}
+[10.463832] (-) TimerEvent: {}
+[10.564387] (-) TimerEvent: {}
+[10.664962] (-) TimerEvent: {}
+[10.765592] (-) TimerEvent: {}
+[10.866210] (-) TimerEvent: {}
+[10.966800] (-) TimerEvent: {}
+[11.067427] (-) TimerEvent: {}
+[11.168005] (-) TimerEvent: {}
+[11.268517] (-) TimerEvent: {}
+[11.369051] (-) TimerEvent: {}
+[11.469715] (-) TimerEvent: {}
+[11.570200] (-) TimerEvent: {}
+[11.670751] (-) TimerEvent: {}
+[11.771317] (-) TimerEvent: {}
+[11.871818] (-) TimerEvent: {}
+[11.972348] (-) TimerEvent: {}
+[12.072843] (-) TimerEvent: {}
+[12.173345] (-) TimerEvent: {}
+[12.274036] (-) TimerEvent: {}
+[12.374634] (-) TimerEvent: {}
+[12.475113] (-) TimerEvent: {}
+[12.575604] (-) TimerEvent: {}
+[12.676237] (-) TimerEvent: {}
+[12.776707] (-) TimerEvent: {}
+[12.877308] (-) TimerEvent: {}
+[12.977857] (-) TimerEvent: {}
+[13.078337] (-) TimerEvent: {}
+[13.178856] (-) TimerEvent: {}
+[13.279414] (-) TimerEvent: {}
+[13.379954] (-) TimerEvent: {}
+[13.480482] (-) TimerEvent: {}
+[13.581097] (-) TimerEvent: {}
+[13.681650] (-) TimerEvent: {}
+[13.782158] (-) TimerEvent: {}
+[13.882753] (-) TimerEvent: {}
+[13.983362] (-) TimerEvent: {}
+[14.083920] (-) TimerEvent: {}
+[14.194912] (-) TimerEvent: {}
+[14.295420] (-) TimerEvent: {}
+[14.395896] (-) TimerEvent: {}
+[14.496448] (-) TimerEvent: {}
+[14.597013] (-) TimerEvent: {}
+[14.697677] (-) TimerEvent: {}
+[14.798142] (-) TimerEvent: {}
+[14.898607] (-) TimerEvent: {}
+[14.999023] (-) TimerEvent: {}
+[15.099555] (-) TimerEvent: {}
+[15.200095] (-) TimerEvent: {}
+[15.300733] (-) TimerEvent: {}
+[15.401264] (-) TimerEvent: {}
+[15.501994] (-) TimerEvent: {}
+[15.602547] (-) TimerEvent: {}
+[15.703072] (-) TimerEvent: {}
+[15.803627] (-) TimerEvent: {}
+[15.904280] (-) TimerEvent: {}
+[16.004847] (-) TimerEvent: {}
+[16.105357] (-) TimerEvent: {}
+[16.205920] (-) TimerEvent: {}
+[16.306457] (-) TimerEvent: {}
+[16.407116] (-) TimerEvent: {}
+[16.507779] (-) TimerEvent: {}
+[16.608283] (-) TimerEvent: {}
+[16.708765] (-) TimerEvent: {}
+[16.809392] (-) TimerEvent: {}
+[16.909985] (-) TimerEvent: {}
+[17.010897] (-) TimerEvent: {}
+[17.111325] (-) TimerEvent: {}
+[17.211841] (-) TimerEvent: {}
+[17.312375] (-) TimerEvent: {}
+[17.413121] (-) TimerEvent: {}
+[17.513674] (-) TimerEvent: {}
+[17.614276] (-) TimerEvent: {}
+[17.714685] (-) TimerEvent: {}
+[17.815217] (-) TimerEvent: {}
+[17.915690] (-) TimerEvent: {}
+[18.016157] (-) TimerEvent: {}
+[18.116537] (-) TimerEvent: {}
+[18.217078] (-) TimerEvent: {}
+[18.317445] (-) TimerEvent: {}
+[18.417853] (-) TimerEvent: {}
+[18.518373] (-) TimerEvent: {}
+[18.618871] (-) TimerEvent: {}
+[18.719249] (-) TimerEvent: {}
+[18.819819] (-) TimerEvent: {}
+[18.920297] (-) TimerEvent: {}
+[19.020695] (-) TimerEvent: {}
+[19.121242] (-) TimerEvent: {}
+[19.221745] (-) TimerEvent: {}
+[19.322318] (-) TimerEvent: {}
+[19.401758] (fk) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable fk_matrix2\x1b[0m\n'}
+[19.422448] (-) TimerEvent: {}
+[19.523079] (-) TimerEvent: {}
+[19.623764] (-) TimerEvent: {}
+[19.724282] (-) TimerEvent: {}
+[19.824780] (-) TimerEvent: {}
+[19.925197] (-) TimerEvent: {}
+[20.025650] (-) TimerEvent: {}
+[20.044556] (fk) StdoutLine: {'line': b'[100%] Built target fk_matrix2\n'}
+[20.087614] (fk) CommandEnded: {'returncode': 0}
+[20.088991] (fk) JobProgress: {'identifier': 'fk', 'progress': 'install'}
+[20.105583] (fk) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspace/NewManArch/build/fk'], 'cwd': '/workspace/NewManArch/build/fk', 'env': OrderedDict({'HOSTNAME': 'd8c644890fe6', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspace/NewManArch/install/action_interfaces/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/workspace', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/NewManArch/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/ik:/workspace/NewManArch/install/fk:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/config_manager:/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/NewManArch/build/fk', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/workspace/NewManArch/install/config_manager/lib/python3.12/site-packages:/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/ik:/workspace/NewManArch/install/fk:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager:/opt/ros/jazzy'}), 'shell': False}
+[20.121805] (fk) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[20.122433] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/lib/fk/fk_matrix\n'}
+[20.122768] (fk) StdoutLine: {'line': b'-- Installing: /workspace/NewManArch/install/fk/lib/fk/fk_matrix2\n'}
+[20.125881] (-) TimerEvent: {}
+[20.132379] (fk) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/fk/lib/fk/fk_matrix2" to ""\n'}
+[20.133011] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/package_run_dependencies/fk\n'}
+[20.133353] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/parent_prefix_path/fk\n'}
+[20.133700] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.sh\n'}
+[20.133934] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.dsv\n'}
+[20.134194] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.sh\n'}
+[20.134424] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.dsv\n'}
+[20.134657] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.bash\n'}
+[20.134889] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.sh\n'}
+[20.135127] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.zsh\n'}
+[20.135383] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.dsv\n'}
+[20.135623] (fk) StdoutLine: {'line': b'-- Installing: /workspace/NewManArch/install/fk/share/fk/package.dsv\n'}
+[20.135850] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/packages/fk\n'}
+[20.136337] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig.cmake\n'}
+[20.136810] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig-version.cmake\n'}
+[20.138500] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/package.xml\n'}
+[20.139391] (fk) CommandEnded: {'returncode': 0}
+[20.183115] (fk) JobEnded: {'identifier': 'fk', 'rc': 0}
+[20.185158] (-) EventReactorShutdown: {}

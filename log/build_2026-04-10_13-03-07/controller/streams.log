@@ -1,0 +1,25 @@
+[0.024s] Invoking command in '/workspace/NewManArch/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/controller -- -j16 -l16
+[0.160s] [ 50%] [32mBuilding CXX object CMakeFiles/keyboard.dir/src/keyboard.cpp.o[0m
+[7.915s] [100%] [32m[1mLinking CXX executable keyboard[0m
+[8.238s] [100%] Built target keyboard
+[8.282s] Invoked command in '/workspace/NewManArch/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/controller -- -j16 -l16
+[8.300s] Invoking command in '/workspace/NewManArch/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/controller
+[8.316s] -- Install configuration: ""
+[8.316s] -- Installing: /workspace/NewManArch/install/controller/lib/controller/keyboard
+[8.318s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/controller/lib/controller/keyboard" to ""
+[8.319s] -- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/package_run_dependencies/controller
+[8.319s] -- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/parent_prefix_path/controller
+[8.319s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/ament_prefix_path.sh
+[8.319s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/ament_prefix_path.dsv
+[8.320s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/path.sh
+[8.320s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/path.dsv
+[8.320s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.bash
+[8.320s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.sh
+[8.320s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.zsh
+[8.321s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.dsv
+[8.322s] -- Installing: /workspace/NewManArch/install/controller/share/controller/package.dsv
+[8.322s] -- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/packages/controller
+[8.323s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/cmake/controllerConfig.cmake
+[8.324s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/cmake/controllerConfig-version.cmake
+[8.324s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/package.xml
+[8.325s] Invoked command in '/workspace/NewManArch/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/controller

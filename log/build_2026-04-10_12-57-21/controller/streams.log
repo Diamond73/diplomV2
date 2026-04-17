@@ -1,0 +1,32 @@
+[0.023s] Invoking command in '/workspace/NewManArch/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/controller -- -j16 -l16
+[0.138s] [ 50%] [32mBuilding CXX object CMakeFiles/keyboard.dir/src/keyboard.cpp.o[0m
+[3.673s] [01m[K/workspace/NewManArch/src/controller/src/keyboard.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[3.673s] [01m[K/workspace/NewManArch/src/controller/src/keyboard.cpp:40:14:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargc[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[3.674s]    40 | int main([01;35m[Kint argc[m[K, char ** argv)
+[3.674s]       |          [01;35m[K~~~~^~~~[m[K
+[3.674s] [01m[K/workspace/NewManArch/src/controller/src/keyboard.cpp:40:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargv[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[3.674s]    40 | int main(int argc, [01;35m[Kchar ** argv[m[K)
+[3.674s]       |                    [01;35m[K~~~~~~~~^~~~[m[K
+[5.202s] [100%] [32m[1mLinking CXX executable keyboard[0m
+[5.487s] [100%] Built target keyboard
+[5.530s] Invoked command in '/workspace/NewManArch/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/controller -- -j16 -l16
+[5.547s] Invoking command in '/workspace/NewManArch/build/controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/controller
+[5.559s] -- Install configuration: ""
+[5.560s] -- Installing: /workspace/NewManArch/install/controller/lib/controller/keyboard
+[5.560s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/controller/lib/controller/keyboard" to ""
+[5.560s] -- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/package_run_dependencies/controller
+[5.560s] -- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/parent_prefix_path/controller
+[5.560s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/ament_prefix_path.sh
+[5.560s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/ament_prefix_path.dsv
+[5.560s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/path.sh
+[5.561s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/path.dsv
+[5.561s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.bash
+[5.561s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.sh
+[5.561s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.zsh
+[5.561s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.dsv
+[5.561s] -- Installing: /workspace/NewManArch/install/controller/share/controller/package.dsv
+[5.561s] -- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/packages/controller
+[5.561s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/cmake/controllerConfig.cmake
+[5.561s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/cmake/controllerConfig-version.cmake
+[5.561s] -- Up-to-date: /workspace/NewManArch/install/controller/share/controller/package.xml
+[5.564s] Invoked command in '/workspace/NewManArch/build/controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/controller

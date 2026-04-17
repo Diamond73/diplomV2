@@ -1,0 +1,27 @@
+[0.012s] Invoking command in '/workspace/NewManArch/build/ik': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/ik -- -j16 -l16
+[0.098s] [ 25%] [32mBuilding CXX object CMakeFiles/test_solver.dir/src/test_solver.cpp.o[0m
+[0.099s] [ 75%] Built target ik_6dof_analitic
+[3.322s] [100%] [32m[1mLinking CXX executable test_solver[0m
+[3.467s] [100%] Built target test_solver
+[3.510s] Invoked command in '/workspace/NewManArch/build/ik' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/ik -- -j16 -l16
+[3.525s] Invoking command in '/workspace/NewManArch/build/ik': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/ik
+[3.537s] -- Install configuration: ""
+[3.537s] -- Up-to-date: /workspace/NewManArch/install/ik/lib/ik/ik_6dof_analitic
+[3.537s] -- Installing: /workspace/NewManArch/install/ik/lib/ik/test_solver
+[3.538s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/ik/lib/ik/test_solver" to ""
+[3.538s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ament_index/resource_index/package_run_dependencies/ik
+[3.538s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ament_index/resource_index/parent_prefix_path/ik
+[3.538s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ik/environment/ament_prefix_path.sh
+[3.538s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ik/environment/ament_prefix_path.dsv
+[3.538s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ik/environment/path.sh
+[3.538s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ik/environment/path.dsv
+[3.539s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ik/local_setup.bash
+[3.539s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ik/local_setup.sh
+[3.539s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ik/local_setup.zsh
+[3.539s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ik/local_setup.dsv
+[3.539s] -- Installing: /workspace/NewManArch/install/ik/share/ik/package.dsv
+[3.539s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ament_index/resource_index/packages/ik
+[3.539s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ik/cmake/ikConfig.cmake
+[3.539s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ik/cmake/ikConfig-version.cmake
+[3.539s] -- Up-to-date: /workspace/NewManArch/install/ik/share/ik/package.xml
+[3.541s] Invoked command in '/workspace/NewManArch/build/ik' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/ik

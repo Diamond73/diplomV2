@@ -1,0 +1,8 @@
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:3[m[K:
+[01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:[m[K In member function ‘[01m[Kvoid server::[01;32m[KlistenerAngular[m[K(std_msgs::msg::Float64MultiArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:112:45:[m[K [01;35m[Kwarning: [m[Ktoo many arguments for format [[01;35m[K-Wformat-extra-args[m[K]
+  112 |             RCLCPP_INFO(this->get_logger(), [01;35m[K"&lf"[m[K,msg->data[0]);
+      |                                             [01;35m[K^~~~~[m[K

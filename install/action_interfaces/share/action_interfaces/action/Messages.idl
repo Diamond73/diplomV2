@@ -1,0 +1,31 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from action_interfaces/action/Messages.action
+// generated code does not contain a copyright notice
+
+
+module action_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "команда от пользователя 0-5 (направление) 6 - добавить точку в траекторию 7 сгенерировать траекторию 8 сохранить траекторию ")
+    struct Messages_Goal {
+      int32 command;
+
+      string solv_pack;
+
+      string solv_node;
+    };
+    typedef double double__6[6];
+    @verbatim (language="comment", text=
+      "углы для манипулятора")
+    struct Messages_Result {
+      double__6 action;
+    };
+    @verbatim (language="comment", text=
+      "успех или не успех")
+    struct Messages_Feedback {
+      boolean res;
+
+      int32 error;
+    };
+  };
+};

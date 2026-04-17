@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "action_interfaces/action/Messages2_Feedback",
+      "fields": [
+        {
+          "name": "erro",
+          "type": {
+            "type_id": 15,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "error_num",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "action_interfaces/action/Messages2_Feedback",
+      "hash_string": "RIHS01_615007027e6c813bf0b5194a01b5e0236620082de1fa17edb8a9850962a8108d"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+/workspace/NewManArch/install/controll_client_cpp/lib/controll_client_cpp/controll-client
+/workspace/NewManArch/install/controll_client_cpp/share/ament_index/resource_index/package_run_dependencies/controll_client_cpp
+/workspace/NewManArch/install/controll_client_cpp/share/ament_index/resource_index/parent_prefix_path/controll_client_cpp
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/environment/ament_prefix_path.sh
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/environment/ament_prefix_path.dsv
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/environment/path.sh
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/environment/path.dsv
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/local_setup.bash
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/local_setup.sh
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/local_setup.zsh
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/local_setup.dsv
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/package.dsv
+/workspace/NewManArch/install/controll_client_cpp/share/ament_index/resource_index/packages/controll_client_cpp
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/cmake/controll_client_cppConfig.cmake
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/cmake/controll_client_cppConfig-version.cmake
+/workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/package.xml

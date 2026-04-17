@@ -1,0 +1,10 @@
+/workspace/NewManArch/build/main_server_cpp/CMakeFiles/uninstall.dir
+/workspace/NewManArch/build/main_server_cpp/CMakeFiles/main_server_cpp_uninstall.dir
+/workspace/NewManArch/build/main_server_cpp/CMakeFiles/server_cpp.dir
+/workspace/NewManArch/build/main_server_cpp/CMakeFiles/test.dir
+/workspace/NewManArch/build/main_server_cpp/CMakeFiles/edit_cache.dir
+/workspace/NewManArch/build/main_server_cpp/CMakeFiles/rebuild_cache.dir
+/workspace/NewManArch/build/main_server_cpp/CMakeFiles/list_install_components.dir
+/workspace/NewManArch/build/main_server_cpp/CMakeFiles/install.dir
+/workspace/NewManArch/build/main_server_cpp/CMakeFiles/install/local.dir
+/workspace/NewManArch/build/main_server_cpp/CMakeFiles/install/strip.dir

@@ -1,0 +1,11 @@
+/workspace/NewManArch/build/ik/CMakeFiles/uninstall.dir
+/workspace/NewManArch/build/ik/CMakeFiles/ik_uninstall.dir
+/workspace/NewManArch/build/ik/CMakeFiles/ik_6dof_analitic.dir
+/workspace/NewManArch/build/ik/CMakeFiles/test_solver.dir
+/workspace/NewManArch/build/ik/CMakeFiles/test.dir
+/workspace/NewManArch/build/ik/CMakeFiles/edit_cache.dir
+/workspace/NewManArch/build/ik/CMakeFiles/rebuild_cache.dir
+/workspace/NewManArch/build/ik/CMakeFiles/list_install_components.dir
+/workspace/NewManArch/build/ik/CMakeFiles/install.dir
+/workspace/NewManArch/build/ik/CMakeFiles/install/local.dir
+/workspace/NewManArch/build/ik/CMakeFiles/install/strip.dir

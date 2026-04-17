@@ -1,0 +1,109 @@
+[0.000000] (-) TimerEvent: {}
+[0.000647] (-) JobUnselected: {'identifier': 'action_interfaces'}
+[0.000710] (-) JobUnselected: {'identifier': 'controll_client_cpp'}
+[0.000747] (-) JobUnselected: {'identifier': 'main_server_cpp'}
+[0.000774] (controller) JobQueued: {'identifier': 'controller', 'dependencies': OrderedDict()}
+[0.002158] (controller) JobStarted: {'identifier': 'controller'}
+[0.018266] (controller) JobProgress: {'identifier': 'controller', 'progress': 'cmake'}
+[0.019556] (controller) JobProgress: {'identifier': 'controller', 'progress': 'build'}
+[0.021162] (controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspace/NewManArch/build/controller', '--', '-j16', '-l16'], 'cwd': '/workspace/NewManArch/build/controller', 'env': OrderedDict({'HOSTNAME': '3815997fdd02', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspace/NewManArch/install/action_interfaces/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/workspace/NewManArch/src', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/NewManArch/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/NewManArch/build/controller', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy'}), 'shell': False}
+[0.099836] (-) TimerEvent: {}
+[0.134917] (controller) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/keyboard.dir/src/keyboard.cpp.o\x1b[0m\n'}
+[0.199963] (-) TimerEvent: {}
+[0.300363] (-) TimerEvent: {}
+[0.400842] (-) TimerEvent: {}
+[0.501269] (-) TimerEvent: {}
+[0.601748] (-) TimerEvent: {}
+[0.702132] (-) TimerEvent: {}
+[0.802498] (-) TimerEvent: {}
+[0.902924] (-) TimerEvent: {}
+[1.003297] (-) TimerEvent: {}
+[1.103796] (-) TimerEvent: {}
+[1.204225] (-) TimerEvent: {}
+[1.304682] (-) TimerEvent: {}
+[1.405123] (-) TimerEvent: {}
+[1.505552] (-) TimerEvent: {}
+[1.606005] (-) TimerEvent: {}
+[1.706785] (-) TimerEvent: {}
+[1.807495] (-) TimerEvent: {}
+[1.907893] (-) TimerEvent: {}
+[2.008315] (-) TimerEvent: {}
+[2.108767] (-) TimerEvent: {}
+[2.209164] (-) TimerEvent: {}
+[2.309586] (-) TimerEvent: {}
+[2.409942] (-) TimerEvent: {}
+[2.510317] (-) TimerEvent: {}
+[2.610790] (-) TimerEvent: {}
+[2.711193] (-) TimerEvent: {}
+[2.811561] (-) TimerEvent: {}
+[2.911949] (-) TimerEvent: {}
+[3.012334] (-) TimerEvent: {}
+[3.112812] (-) TimerEvent: {}
+[3.213224] (-) TimerEvent: {}
+[3.313687] (-) TimerEvent: {}
+[3.414107] (-) TimerEvent: {}
+[3.514605] (-) TimerEvent: {}
+[3.615156] (-) TimerEvent: {}
+[3.715618] (-) TimerEvent: {}
+[3.816128] (-) TimerEvent: {}
+[3.916641] (-) TimerEvent: {}
+[4.017040] (-) TimerEvent: {}
+[4.117469] (-) TimerEvent: {}
+[4.217866] (-) TimerEvent: {}
+[4.318396] (-) TimerEvent: {}
+[4.418788] (-) TimerEvent: {}
+[4.519259] (-) TimerEvent: {}
+[4.619638] (-) TimerEvent: {}
+[4.720058] (-) TimerEvent: {}
+[4.820444] (-) TimerEvent: {}
+[4.920826] (-) TimerEvent: {}
+[5.021177] (-) TimerEvent: {}
+[5.121553] (-) TimerEvent: {}
+[5.221905] (-) TimerEvent: {}
+[5.322281] (-) TimerEvent: {}
+[5.422752] (-) TimerEvent: {}
+[5.523080] (-) TimerEvent: {}
+[5.623451] (-) TimerEvent: {}
+[5.723790] (-) TimerEvent: {}
+[5.824139] (-) TimerEvent: {}
+[5.924529] (-) TimerEvent: {}
+[6.024895] (-) TimerEvent: {}
+[6.125269] (-) TimerEvent: {}
+[6.225671] (-) TimerEvent: {}
+[6.326009] (-) TimerEvent: {}
+[6.426335] (-) TimerEvent: {}
+[6.526749] (-) TimerEvent: {}
+[6.627175] (-) TimerEvent: {}
+[6.727544] (-) TimerEvent: {}
+[6.827946] (-) TimerEvent: {}
+[6.928412] (-) TimerEvent: {}
+[7.006233] (controller) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable keyboard\x1b[0m\n'}
+[7.028657] (-) TimerEvent: {}
+[7.129034] (-) TimerEvent: {}
+[7.229386] (-) TimerEvent: {}
+[7.271812] (controller) StdoutLine: {'line': b'[100%] Built target keyboard\n'}
+[7.288887] (controller) CommandEnded: {'returncode': 0}
+[7.289953] (controller) JobProgress: {'identifier': 'controller', 'progress': 'install'}
+[7.303175] (controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspace/NewManArch/build/controller'], 'cwd': '/workspace/NewManArch/build/controller', 'env': OrderedDict({'HOSTNAME': '3815997fdd02', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspace/NewManArch/install/action_interfaces/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/workspace/NewManArch/src', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/NewManArch/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/NewManArch/build/controller', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy'}), 'shell': False}
+[7.315713] (controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.316175] (controller) StdoutLine: {'line': b'-- Installing: /workspace/NewManArch/install/controller/lib/controller/keyboard\n'}
+[7.317795] (controller) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/controller/lib/controller/keyboard" to ""\n'}
+[7.318064] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/package_run_dependencies/controller\n'}
+[7.318193] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/parent_prefix_path/controller\n'}
+[7.318405] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/ament_prefix_path.sh\n'}
+[7.318543] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/ament_prefix_path.dsv\n'}
+[7.318804] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/path.sh\n'}
+[7.319328] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/path.dsv\n'}
+[7.319502] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.bash\n'}
+[7.319617] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.sh\n'}
+[7.319750] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.zsh\n'}
+[7.319866] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.dsv\n'}
+[7.319966] (controller) StdoutLine: {'line': b'-- Installing: /workspace/NewManArch/install/controller/share/controller/package.dsv\n'}
+[7.320060] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/packages/controller\n'}
+[7.320159] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/cmake/controllerConfig.cmake\n'}
+[7.320253] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/cmake/controllerConfig-version.cmake\n'}
+[7.320344] (controller) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/package.xml\n'}
+[7.322360] (controller) CommandEnded: {'returncode': 0}
+[7.329798] (-) TimerEvent: {}
+[7.354114] (controller) JobEnded: {'identifier': 'controller', 'rc': 0}
+[7.355732] (-) EventReactorShutdown: {}

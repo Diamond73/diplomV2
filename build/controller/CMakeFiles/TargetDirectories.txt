@@ -1,0 +1,10 @@
+/workspace/NewManArch/build/controller/CMakeFiles/uninstall.dir
+/workspace/NewManArch/build/controller/CMakeFiles/controller_uninstall.dir
+/workspace/NewManArch/build/controller/CMakeFiles/keyboard.dir
+/workspace/NewManArch/build/controller/CMakeFiles/test.dir
+/workspace/NewManArch/build/controller/CMakeFiles/edit_cache.dir
+/workspace/NewManArch/build/controller/CMakeFiles/rebuild_cache.dir
+/workspace/NewManArch/build/controller/CMakeFiles/list_install_components.dir
+/workspace/NewManArch/build/controller/CMakeFiles/install.dir
+/workspace/NewManArch/build/controller/CMakeFiles/install/local.dir
+/workspace/NewManArch/build/controller/CMakeFiles/install/strip.dir

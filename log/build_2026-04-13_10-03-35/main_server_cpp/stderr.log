@@ -1,0 +1,7 @@
+[01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:[m[K In member function ‘[01m[Kbool server::[01;32m[Kswitch_solver[m[K(const std::string&)[m[K’:
+[01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:131:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<action_interfaces::srv::SwitchSolver_Request_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type = struct action_interfaces::srv::SwitchSolver_Request_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct action_interfaces::srv::SwitchSolver_Request_<std::allocator<void> >[m[K’} has no member named ‘[01m[Ksolver_type[m[K’
+  131 |         request->[01;31m[Ksolver_type[m[K = solver;
+      |                  [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/server_cpp.dir/build.make:76: CMakeFiles/server_cpp.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/server_cpp.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

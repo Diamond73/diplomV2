@@ -1,0 +1,7 @@
+string calc_node
+float64[] input
+---
+float64[] output
+---
+bool erro
+int32 error_num

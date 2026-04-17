@@ -1,0 +1,355 @@
+[0.028s] Invoking command in '/workspace/NewManArch/build/action_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/config_manager:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/action_interfaces -- -j16 -l16
+[0.092s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.162s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.401s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.465s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.494s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.535s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.580s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.735s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.740s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.922s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.105s] -- Found action_msgs: 2.0.3 (/opt/ros/jazzy/share/action_msgs/cmake)
+[1.194s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.219s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.796s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.108s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.234s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.239s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.968s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.012s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.033s] -- Added test 'lint_cmake' to check CMake code style
+[3.035s] -- Added test 'xmllint' to check XML markup files
+[3.039s] -- Configuring done (3.0s)
+[3.142s] -- Generating done (0.1s)
+[3.182s] -- Build files have been written to: /workspace/NewManArch/build/action_interfaces
+[3.278s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[3.302s] [  1%] Built target ament_cmake_python_copy_action_interfaces
+[3.758s] running egg_info
+[3.790s] writing action_interfaces.egg-info/PKG-INFO
+[3.791s] writing dependency_links to action_interfaces.egg-info/dependency_links.txt
+[3.792s] writing top-level names to action_interfaces.egg-info/top_level.txt
+[3.885s] reading manifest file 'action_interfaces.egg-info/SOURCES.txt'
+[3.886s] writing manifest file 'action_interfaces.egg-info/SOURCES.txt'
+[3.957s] [  1%] Built target ament_cmake_python_build_action_interfaces_egg
+[3.995s] [  1%] Built target action_interfaces__rosidl_generator_type_description
+[4.018s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.039s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[5.744s] [  4%] Built target action_interfaces__cpp
+[5.951s] [  6%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/action/detail/messages2__description.c.o[0m
+[5.953s] [  7%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/action/detail/messages__description.c.o[0m
+[5.954s] [  9%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/action/detail/messages2__type_support.c.o[0m
+[5.954s] [ 10%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/action/detail/messages__type_support.c.o[0m
+[5.955s] [ 12%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/action/detail/messages__functions.c.o[0m
+[5.957s] [ 14%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/srv/detail/switch_solver__functions.c.o[0m
+[5.959s] [ 15%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/srv/detail/switch_solver__type_support.c.o[0m
+[5.960s] [ 17%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/srv/detail/switch_solver__description.c.o[0m
+[5.960s] [ 18%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/action/detail/messages2__functions.c.o[0m
+[5.962s] [ 21%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/msg/detail/solver_config__type_support.c.o[0m
+[5.963s] [ 21%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/msg/detail/solver_config__description.c.o[0m
+[5.963s] [ 23%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_c.dir/rosidl_generator_c/action_interfaces/msg/detail/solver_config__functions.c.o[0m
+[6.462s] [ 25%] [32m[1mLinking C shared library libaction_interfaces__rosidl_generator_c.so[0m
+[6.576s] [ 25%] Built target action_interfaces__rosidl_generator_c
+[6.600s] [ 26%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[6.602s] [ 28%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[6.603s] [ 29%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[6.608s] [ 31%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[6.609s] [ 32%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[6.613s] [ 34%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[7.687s] [ 35%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/action_interfaces/action/messages__type_support.cpp.o[0m
+[7.688s] [ 37%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/action_interfaces/msg/solver_config__type_support.cpp.o[0m
+[7.690s] [ 40%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/action_interfaces/action/messages__type_support.cpp.o[0m
+[7.690s] [ 40%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/action_interfaces/action/messages2__type_support.cpp.o[0m
+[7.691s] [ 42%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/action_interfaces/msg/solver_config__type_support.cpp.o[0m
+[7.691s] [ 45%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/action_interfaces/srv/switch_solver__type_support.cpp.o[0m
+[7.692s] [ 45%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/action_interfaces/srv/switch_solver__type_support.cpp.o[0m
+[7.694s] [ 46%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/action_interfaces/action/messages2__type_support.cpp.o[0m
+[7.841s] [ 48%] [32m[1mLinking CXX shared library libaction_interfaces__rosidl_typesupport_c.so[0m
+[7.970s] [ 48%] Built target action_interfaces__rosidl_typesupport_c
+[8.038s] [ 50%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/action_interfaces/action/detail/messages__type_support.c.o[0m
+[8.045s] [ 53%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/action_interfaces/action/detail/messages2__type_support.c.o[0m
+[8.045s] [ 53%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/action_interfaces/srv/detail/switch_solver__type_support.c.o[0m
+[8.046s] [ 54%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/action_interfaces/msg/detail/solver_config__type_support.c.o[0m
+[8.265s] [ 56%] [32m[1mLinking C shared library libaction_interfaces__rosidl_typesupport_introspection_c.so[0m
+[8.305s] [ 57%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/action_interfaces/srv/detail/switch_solver__type_support.cpp.o[0m
+[8.309s] [ 60%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/action_interfaces/action/detail/messages2__type_support.cpp.o[0m
+[8.310s] [ 60%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/action_interfaces/action/detail/messages__type_support.cpp.o[0m
+[8.310s] [ 62%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/action_interfaces/msg/detail/solver_config__type_support.cpp.o[0m
+[8.348s] [ 62%] Built target action_interfaces__rosidl_typesupport_introspection_c
+[8.771s] [ 64%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/action_interfaces/msg/detail/dds_fastrtps/solver_config__type_support.cpp.o[0m
+[8.774s] [ 65%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/action_interfaces/action/detail/dds_fastrtps/messages__type_support.cpp.o[0m
+[8.776s] [ 67%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/action_interfaces/action/detail/dds_fastrtps/messages2__type_support.cpp.o[0m
+[8.777s] [ 68%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/action_interfaces/srv/detail/dds_fastrtps/switch_solver__type_support.cpp.o[0m
+[9.749s] [ 70%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/action_interfaces/action/detail/messages__type_support_c.cpp.o[0m
+[9.751s] [ 71%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/action_interfaces/msg/detail/solver_config__type_support_c.cpp.o[0m
+[9.754s] [ 73%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/action_interfaces/srv/detail/switch_solver__type_support_c.cpp.o[0m
+[9.759s] [ 75%] [32mBuilding CXX object CMakeFiles/action_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/action_interfaces/action/detail/messages2__type_support_c.cpp.o[0m
+[10.415s] [ 76%] [32m[1mLinking CXX shared library libaction_interfaces__rosidl_typesupport_cpp.so[0m
+[10.694s] [ 76%] Built target action_interfaces__rosidl_typesupport_cpp
+[11.368s] [ 78%] [32m[1mLinking CXX shared library libaction_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[11.601s] [ 78%] Built target action_interfaces__rosidl_typesupport_introspection_cpp
+[11.850s] [ 79%] [32m[1mLinking CXX shared library libaction_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[12.022s] [ 79%] Built target action_interfaces__rosidl_typesupport_fastrtps_c
+[12.582s] [ 81%] [32m[1mLinking CXX shared library libaction_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[12.805s] [ 81%] Built target action_interfaces__rosidl_typesupport_fastrtps_cpp
+[12.851s] [ 81%] Built target action_interfaces
+[12.893s] [ 82%] [34m[1mGenerating Python code for ROS interfaces[0m
+[15.819s] [ 82%] Built target action_interfaces__py
+[15.888s] [ 85%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_py.dir/rosidl_generator_py/action_interfaces/msg/_solver_config_s.c.o[0m
+[15.888s] [ 85%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_py.dir/rosidl_generator_py/action_interfaces/srv/_switch_solver_s.c.o[0m
+[15.889s] [ 87%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_py.dir/rosidl_generator_py/action_interfaces/action/_messages_s.c.o[0m
+[15.889s] [ 89%] [32mBuilding C object CMakeFiles/action_interfaces__rosidl_generator_py.dir/rosidl_generator_py/action_interfaces/action/_messages2_s.c.o[0m
+[16.493s] [ 90%] [32m[1mLinking C shared library libaction_interfaces__rosidl_generator_py.so[0m
+[16.589s] [ 90%] Built target action_interfaces__rosidl_generator_py
+[16.642s] [ 92%] [32mBuilding C object CMakeFiles/action_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/action_interfaces/_action_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[16.645s] [ 93%] [32mBuilding C object CMakeFiles/action_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/action_interfaces/_action_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[16.645s] [ 95%] [32mBuilding C object CMakeFiles/action_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/action_interfaces/_action_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[17.023s] [ 96%] [32m[1mLinking C shared module rosidl_generator_py/action_interfaces/action_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[17.024s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/action_interfaces/action_interfaces_s__rosidl_typesupport_c.so[0m
+[17.050s] [100%] [32m[1mLinking C shared module rosidl_generator_py/action_interfaces/action_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[17.085s] [100%] Built target action_interfaces_s__rosidl_typesupport_c
+[17.092s] [100%] Built target action_interfaces_s__rosidl_typesupport_introspection_c
+[17.122s] [100%] Built target action_interfaces_s__rosidl_typesupport_fastrtps_c
+[17.147s] Invoked command in '/workspace/NewManArch/build/action_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/config_manager:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/action_interfaces -- -j16 -l16
+[17.168s] Invoking command in '/workspace/NewManArch/build/action_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/config_manager:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/action_interfaces
+[17.184s] -- Install configuration: ""
+[17.185s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/ament_index/resource_index/rosidl_interfaces/action_interfaces
+[17.185s] -- Installing: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/action/Messages.json
+[17.186s] -- Installing: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/action/Messages2.json
+[17.186s] -- Installing: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/srv/SwitchSolver.json
+[17.186s] -- Installing: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/msg/SolverConfig.json
+[17.187s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces
+[17.187s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action
+[17.187s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/messages2.h
+[17.187s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail
+[17.188s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__functions.h
+[17.188s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__type_support.h
+[17.188s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__description.c
+[17.189s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__description.c
+[17.189s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__type_support.c
+[17.190s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__functions.c
+[17.190s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__functions.c
+[17.190s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__struct.h
+[17.191s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__struct.h
+[17.191s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__functions.h
+[17.191s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__type_support.h
+[17.191s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__type_support.c
+[17.192s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/messages.h
+[17.192s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg
+[17.192s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/rosidl_generator_c__visibility_control.h
+[17.192s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail
+[17.192s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__type_support.c
+[17.192s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__struct.h
+[17.192s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__type_support.h
+[17.193s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__description.c
+[17.193s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__functions.c
+[17.193s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__functions.h
+[17.193s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/solver_config.h
+[17.193s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv
+[17.193s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail
+[17.193s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__functions.h
+[17.194s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__type_support.h
+[17.194s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__description.c
+[17.194s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__type_support.c
+[17.194s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__functions.c
+[17.194s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__struct.h
+[17.194s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/switch_solver.h
+[17.194s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/environment/library_path.sh
+[17.195s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/environment/library_path.dsv
+[17.195s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_generator_c.so
+[17.195s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_generator_c.so" to ""
+[17.195s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces
+[17.195s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action
+[17.195s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail
+[17.196s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__rosidl_typesupport_fastrtps_c.h
+[17.196s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__rosidl_typesupport_fastrtps_c.h
+[17.196s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg
+[17.196s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[17.196s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail
+[17.196s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__rosidl_typesupport_fastrtps_c.h
+[17.196s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv
+[17.197s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail
+[17.197s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__rosidl_typesupport_fastrtps_c.h
+[17.197s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_fastrtps_c.so
+[17.197s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[17.198s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces
+[17.198s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action
+[17.198s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/messages.hpp
+[17.198s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/messages2.hpp
+[17.198s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail
+[17.198s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__builder.hpp
+[17.199s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__struct.hpp
+[17.199s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__type_support.hpp
+[17.199s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__builder.hpp
+[17.200s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__traits.hpp
+[17.200s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__struct.hpp
+[17.200s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__traits.hpp
+[17.200s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__type_support.hpp
+[17.201s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg
+[17.201s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/solver_config.hpp
+[17.201s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail
+[17.201s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__struct.hpp
+[17.202s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__type_support.hpp
+[17.202s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__traits.hpp
+[17.202s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__builder.hpp
+[17.202s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[17.203s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv
+[17.203s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/switch_solver.hpp
+[17.203s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail
+[17.204s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__struct.hpp
+[17.204s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__traits.hpp
+[17.204s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__builder.hpp
+[17.205s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__type_support.hpp
+[17.205s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces
+[17.205s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action
+[17.205s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail
+[17.205s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__rosidl_typesupport_fastrtps_cpp.hpp
+[17.205s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/dds_fastrtps
+[17.206s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__rosidl_typesupport_fastrtps_cpp.hpp
+[17.206s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg
+[17.206s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[17.206s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail
+[17.206s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/dds_fastrtps
+[17.206s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__rosidl_typesupport_fastrtps_cpp.hpp
+[17.207s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv
+[17.207s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail
+[17.207s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/dds_fastrtps
+[17.207s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__rosidl_typesupport_fastrtps_cpp.hpp
+[17.207s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[17.207s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[17.207s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces
+[17.208s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action
+[17.208s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail
+[17.208s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__type_support.c
+[17.208s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__rosidl_typesupport_introspection_c.h
+[17.208s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__rosidl_typesupport_introspection_c.h
+[17.208s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__type_support.c
+[17.209s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg
+[17.209s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail
+[17.209s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__type_support.c
+[17.209s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__rosidl_typesupport_introspection_c.h
+[17.209s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[17.209s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv
+[17.209s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail
+[17.210s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__type_support.c
+[17.210s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__rosidl_typesupport_introspection_c.h
+[17.210s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_introspection_c.so
+[17.211s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[17.211s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_c.so
+[17.212s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_c.so" to ""
+[17.212s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces
+[17.212s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action
+[17.212s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail
+[17.213s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__type_support.cpp
+[17.213s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__type_support.cpp
+[17.213s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages__rosidl_typesupport_introspection_cpp.hpp
+[17.213s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/action/detail/messages2__rosidl_typesupport_introspection_cpp.hpp
+[17.213s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg
+[17.213s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail
+[17.214s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__type_support.cpp
+[17.214s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/msg/detail/solver_config__rosidl_typesupport_introspection_cpp.hpp
+[17.214s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv
+[17.214s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail
+[17.214s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__rosidl_typesupport_introspection_cpp.hpp
+[17.214s] -- Installing: /workspace/NewManArch/install/action_interfaces/include/action_interfaces/action_interfaces/srv/detail/switch_solver__type_support.cpp
+[17.215s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_introspection_cpp.so
+[17.216s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[17.216s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_cpp.so
+[17.219s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_typesupport_cpp.so" to ""
+[17.219s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/environment/pythonpath.sh
+[17.220s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/environment/pythonpath.dsv
+[17.221s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces-0.0.0-py3.12.egg-info
+[17.221s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[17.221s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[17.222s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[17.222s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[17.222s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces
+[17.223s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/__init__.py
+[17.223s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/_action_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[17.223s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action
+[17.223s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action/__init__.py
+[17.223s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action/_messages.py
+[17.223s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action/_messages_s.c
+[17.224s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action/_messages2_s.c
+[17.224s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action/_messages2.py
+[17.224s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/msg
+[17.224s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/msg/__init__.py
+[17.224s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/msg/_solver_config.py
+[17.224s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/msg/_solver_config_s.c
+[17.225s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[17.225s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/_action_interfaces_s.ep.rosidl_typesupport_c.c
+[17.225s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action_interfaces_s__rosidl_typesupport_introspection_c.so
+[17.225s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action_interfaces_s__rosidl_typesupport_c.so
+[17.225s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/_action_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[17.226s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/srv
+[17.226s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/srv/__init__.py
+[17.226s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/srv/_switch_solver.py
+[17.226s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/srv/_switch_solver_s.c
+[17.372s] Listing '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces'...
+[17.372s] Compiling '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/__init__.py'...
+[17.372s] Listing '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action'...
+[17.373s] Compiling '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action/__init__.py'...
+[17.373s] Compiling '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action/_messages.py'...
+[17.373s] Compiling '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action/_messages2.py'...
+[17.373s] Listing '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/msg'...
+[17.373s] Compiling '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/msg/__init__.py'...
+[17.373s] Compiling '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/msg/_solver_config.py'...
+[17.374s] Listing '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/srv'...
+[17.374s] Compiling '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/srv/__init__.py'...
+[17.374s] Compiling '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/srv/_switch_solver.py'...
+[17.384s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[17.385s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""
+[17.386s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action_interfaces_s__rosidl_typesupport_introspection_c.so
+[17.386s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action_interfaces_s__rosidl_typesupport_introspection_c.so" to ""
+[17.386s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action_interfaces_s__rosidl_typesupport_c.so
+[17.387s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages/action_interfaces/action_interfaces_s__rosidl_typesupport_c.so" to ""
+[17.387s] -- Installing: /workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_generator_py.so
+[17.388s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/action_interfaces/lib/libaction_interfaces__rosidl_generator_py.so" to ""
+[17.389s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/action/Messages.idl
+[17.389s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/action/Messages2.idl
+[17.389s] -- Installing: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/srv/SwitchSolver.idl
+[17.389s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/msg/SolverConfig.idl
+[17.389s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/action/Messages.action
+[17.389s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/action/Messages2.action
+[17.390s] -- Installing: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/srv/SwitchSolver.srv
+[17.390s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/messages/SolverConfig.msg
+[17.390s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/ament_index/resource_index/package_run_dependencies/action_interfaces
+[17.390s] -- Installing: /workspace/NewManArch/install/action_interfaces/share/ament_index/resource_index/parent_prefix_path/action_interfaces
+[17.390s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/environment/ament_prefix_path.sh
+[17.390s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/environment/ament_prefix_path.dsv
+[17.391s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/environment/path.sh
+[17.391s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/environment/path.dsv
+[17.391s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/local_setup.bash
+[17.391s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/local_setup.sh
+[17.391s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/local_setup.zsh
+[17.391s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/local_setup.dsv
+[17.392s] -- Installing: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/package.dsv
+[17.392s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/ament_index/resource_index/packages/action_interfaces
+[17.392s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/export_action_interfaces__rosidl_generator_cExport.cmake
+[17.392s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/export_action_interfaces__rosidl_generator_cExport-noconfig.cmake
+[17.392s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/export_action_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[17.392s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/export_action_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[17.392s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/export_action_interfaces__rosidl_generator_cppExport.cmake
+[17.392s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/export_action_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[17.393s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/export_action_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[17.393s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/action_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[17.393s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/action_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[17.393s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/action_interfaces__rosidl_typesupport_cExport.cmake
+[17.393s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/action_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[17.393s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/action_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[17.393s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/action_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[17.393s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/action_interfaces__rosidl_typesupport_cppExport.cmake
+[17.394s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/action_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[17.394s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/export_action_interfaces__rosidl_generator_pyExport.cmake
+[17.394s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/export_action_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[17.394s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/rosidl_cmake-extras.cmake
+[17.394s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[17.394s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[17.394s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[17.394s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[17.394s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[17.395s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[17.395s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/action_interfacesConfig.cmake
+[17.395s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake/action_interfacesConfig-version.cmake
+[17.395s] -- Up-to-date: /workspace/NewManArch/install/action_interfaces/share/action_interfaces/package.xml
+[17.397s] Invoked command in '/workspace/NewManArch/build/action_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/config_manager:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/action_interfaces

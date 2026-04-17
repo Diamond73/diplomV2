@@ -1,0 +1,25 @@
+[0.021s] Invoking command in '/workspace/NewManArch/build/controll_client_cpp': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/controll_client_cpp -- -j16 -l16
+[0.111s] [ 50%] [32mBuilding CXX object CMakeFiles/controll-client.dir/src/controll-client.cpp.o[0m
+[6.289s] [100%] [32m[1mLinking CXX executable controll-client[0m
+[6.499s] [100%] Built target controll-client
+[6.542s] Invoked command in '/workspace/NewManArch/build/controll_client_cpp' returned '0': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/controll_client_cpp -- -j16 -l16
+[6.558s] Invoking command in '/workspace/NewManArch/build/controll_client_cpp': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/controll_client_cpp
+[6.570s] -- Install configuration: ""
+[6.570s] -- Installing: /workspace/NewManArch/install/controll_client_cpp/lib/controll_client_cpp/controll-client
+[6.572s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/controll_client_cpp/lib/controll_client_cpp/controll-client" to ""
+[6.572s] -- Installing: /workspace/NewManArch/install/controll_client_cpp/share/ament_index/resource_index/package_run_dependencies/controll_client_cpp
+[6.572s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/ament_index/resource_index/parent_prefix_path/controll_client_cpp
+[6.572s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/environment/ament_prefix_path.sh
+[6.572s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/environment/ament_prefix_path.dsv
+[6.572s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/environment/path.sh
+[6.572s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/environment/path.dsv
+[6.572s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/local_setup.bash
+[6.572s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/local_setup.sh
+[6.573s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/local_setup.zsh
+[6.573s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/local_setup.dsv
+[6.573s] -- Installing: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/package.dsv
+[6.573s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/ament_index/resource_index/packages/controll_client_cpp
+[6.573s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/cmake/controll_client_cppConfig.cmake
+[6.573s] -- Up-to-date: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/cmake/controll_client_cppConfig-version.cmake
+[6.573s] -- Installing: /workspace/NewManArch/install/controll_client_cpp/share/controll_client_cpp/package.xml
+[6.575s] Invoked command in '/workspace/NewManArch/build/controll_client_cpp' returned '0': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/controll_client_cpp

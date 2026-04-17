@@ -1,0 +1,171 @@
+#include "action_interfaces/action/messages.hpp"
+#include "action_interfaces/srv/switch_solver.hpp"
+#include "rclcpp/rclcpp.hpp"
+#include "rclcpp_action/rclcpp_action.hpp"
+#include <array>
+#include <chrono>
+#include <functional>
+#include <memory>
+#include <rclcpp/client.hpp>
+#include <rclcpp/logger.hpp>
+#include <rclcpp/logging.hpp>
+#include <rclcpp/node.hpp>
+#include <rclcpp/publisher.hpp>
+#include <rclcpp/subscription_base.hpp>
+#include <rclcpp_action/create_server.hpp>
+#include <rclcpp_action/server.hpp>
+#include <rclcpp_action/server_goal_handle.hpp>
+#include <rclcpp_action/types.hpp>
+#include <vector>
+#include "std_msgs/msg/float64_multi_array.hpp"
+#include "rclcpp/publisher.hpp"
+#include "rclcpp/subscription.hpp"
+
+class server : public rclcpp::Node {
+private:
+  using manager_msgs = action_interfaces::srv::SwitchSolver;
+  using action_msgs = action_interfaces::action::Messages;
+  using Switch = action_interfaces::srv::SwitchSolver;
+  rclcpp_action::Server<action_msgs>::SharedPtr server_;
+  rclcpp::Client<Switch>::SharedPtr manager_client_;
+
+  std::string curr_ic;
+  std::string curr_fc;
+
+  std::array<double, 6> joint = {0,0,0,0,0,0};
+  std::array<double, 3> coord = {0,0,0};
+
+private:
+  rclcpp_action::GoalResponse handle_goal(
+      const rclcpp_action::GoalUUID &uuid,
+      const std::shared_ptr<const action_interfaces::action::Messages::Goal>
+          goal) {
+    RCLCPP_INFO(this->get_logger(), "TEST %d %s", goal->command,
+                rclcpp_action::to_string(uuid).c_str());
+    return rclcpp_action::GoalResponse::ACCEPT_AND_EXECUTE;
+  }
+
+  rclcpp_action::CancelResponse
+  handle_cancel(const std::shared_ptr<rclcpp_action::ServerGoalHandle<
+                    action_interfaces::action::Messages>>) {
+    RCLCPP_INFO(this->get_logger(), "CANCEL");
+    return rclcpp_action::CancelResponse::ACCEPT;
+  }
+
+  void handle_accepted(
+      const std::shared_ptr<
+          rclcpp_action::ServerGoalHandle<action_interfaces::action::Messages>>
+          goal_handle) {
+
+    std::thread([this, goal_handle]() {
+      auto goal = goal_handle->get_goal();
+      auto feedback = std::make_shared<action_interfaces::action::Messages::Feedback>();
+      auto result = std::make_shared<action_interfaces::action::Messages::Result>();
+
+      if(goal->command==6) {
+        feedback->res = this->switch_solver(goal->solv_name);
+        result->action = {0,0,0,0,0,0};
+      }
+      if(goal->command>=0 && goal->command<=5 && !curr_fc.empty() && !curr_ic.empty()) {
+        
+      }
+
+
+      goal_handle->succeed(result);
+    }).detach();
+  }
+
+public:
+  server() : Node("serve") {
+    using namespace std::placeholders;
+    server_ = rclcpp_action::create_server<action_interfaces::action::Messages>(
+        this, "solver", std::bind(&server::handle_goal, this, _1, _2),
+        std::bind(&server::handle_cancel, this, _1),
+        std::bind(&server::handle_accepted, this, _1));
+
+    manager_client_ = this->create_client<Switch>("switch_solver");
+    //curr_fc = "fc";
+    //curr_ic = "ic";
+  }
+
+  bool switch_solver(const std::string &solver) {
+
+    if (!manager_client_->wait_for_service(std::chrono::seconds(3))) {
+      RCLCPP_ERROR(this->get_logger(), "ERROR MANAGER IS NOT ACTIVATED");
+      return false;
+    }
+
+    auto request = std::make_shared<Switch::Request>();
+
+    request->solver_type = solver;
+    auto future = manager_client_->async_send_request(request);
+
+    if (future.wait_for(std::chrono::seconds(10)) !=
+        std::future_status::ready) {
+      RCLCPP_ERROR(get_logger(), "Timeout waiting for manager response");
+      return false;
+    }
+
+    // 5. Обрабатываем ответ
+    auto response = future.get();
+
+    if (response->success) {
+      RCLCPP_INFO(get_logger(), "Manager: %s", response->message.c_str());
+      RCLCPP_INFO(get_logger(), "Active solver: %s",
+                  response->active_solver.c_str());
+      return true;
+    } else {
+      RCLCPP_ERROR(get_logger(), "Manager failed: %s",
+                   response->message.c_str());
+      return false;
+    }
+  }
+};
+class solverNode : public rclcpp::Node {
+
+private:
+    using message_type = std_msgs::msg::Float64MultiArray;
+    rclcpp::Subscription<message_type>::SharedPtr subAng_;
+    rclcpp::Subscription<message_type>::SharedPtr subCoor_;
+    rclcpp::Publisher<message_type>::SharedPtr pubAng_;
+    rclcpp::Publisher<message_type>::SharedPtr pubCoor_;
+
+    std::vector<double> coord;
+    std::vector<double> joints;
+
+private:
+    void listenerAngular(message_type angular) {
+        RCLCPP_INFO(this->get_logger(),"GET ANGULAR %lf", angular.data[0]);
+        joints = angular.data;
+    }
+
+    void listenerCoord(message_type coordination) {
+        RCLCPP_INFO(this->get_logger(),"GET COORD %lf", coordination.data[0]);
+        joints = coordination.data;
+    }
+public:
+    solverNode() : rclcpp::Node("SolverNode") {
+    subAng_ = this->create_subscription<message_type>("/angular", 10,
+            std::bind(&solverNode::listenerAngular,this, 10));
+    subCoor_ = this->create_subscription<message_type>("/coordination", 10,
+            std::bind(&solverNode::listenerCoord,this, 10));
+
+    pubAng_ = this->create_publisher<message_type>("/angular", 10);
+    pubCoor_ = this->create_publisher<message_type>("/coordination", 10);
+    }
+public: 
+    void set_coord(std::vector<double> coordination) {
+        coord = coordination;
+    }
+    void set_angular(std::vector<double> angular) {
+        this->joints = angular;
+    }
+    
+};
+int main(int argc, char **argv) {
+  rclcpp::init(argc, argv);
+  rclcpp::spin(std::make_shared<server>());
+  rclcpp::shutdown();
+
+  return 0;
+}

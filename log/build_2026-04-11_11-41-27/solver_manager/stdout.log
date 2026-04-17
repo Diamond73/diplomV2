@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/solver_manager/solver_manager.egg-info
+writing ../../build/solver_manager/solver_manager.egg-info/PKG-INFO
+writing dependency_links to ../../build/solver_manager/solver_manager.egg-info/dependency_links.txt
+writing entry points to ../../build/solver_manager/solver_manager.egg-info/entry_points.txt
+writing requirements to ../../build/solver_manager/solver_manager.egg-info/requires.txt
+writing top-level names to ../../build/solver_manager/solver_manager.egg-info/top_level.txt
+writing manifest file '../../build/solver_manager/solver_manager.egg-info/SOURCES.txt'
+reading manifest file '../../build/solver_manager/solver_manager.egg-info/SOURCES.txt'
+writing manifest file '../../build/solver_manager/solver_manager.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /workspace/NewManArch/build/solver_manager/build
+creating /workspace/NewManArch/build/solver_manager/build/lib
+creating /workspace/NewManArch/build/solver_manager/build/lib/solver_manager
+copying solver_manager/__init__.py -> /workspace/NewManArch/build/solver_manager/build/lib/solver_manager
+copying solver_manager/manager_node.py -> /workspace/NewManArch/build/solver_manager/build/lib/solver_manager
+running install
+running install_lib
+creating /workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages/solver_manager
+copying /workspace/NewManArch/build/solver_manager/build/lib/solver_manager/__init__.py -> /workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages/solver_manager
+copying /workspace/NewManArch/build/solver_manager/build/lib/solver_manager/manager_node.py -> /workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages/solver_manager
+byte-compiling /workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages/solver_manager/__init__.py to __init__.cpython-312.pyc
+byte-compiling /workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages/solver_manager/manager_node.py to manager_node.cpython-312.pyc
+running install_data
+creating /workspace/NewManArch/install/solver_manager/share/ament_index
+creating /workspace/NewManArch/install/solver_manager/share/ament_index/resource_index
+creating /workspace/NewManArch/install/solver_manager/share/ament_index/resource_index/packages
+copying resource/solver_manager -> /workspace/NewManArch/install/solver_manager/share/ament_index/resource_index/packages
+copying package.xml -> /workspace/NewManArch/install/solver_manager/share/solver_manager
+running install_egg_info
+Copying ../../build/solver_manager/solver_manager.egg-info to /workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages/solver_manager-0.0.0-py3.12.egg-info
+running install_scripts
+Installing manager_node script to /workspace/NewManArch/install/solver_manager/lib/solver_manager
+writing list of installed files to '/workspace/NewManArch/build/solver_manager/install.log'

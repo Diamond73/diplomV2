@@ -1,0 +1,4 @@
+Invoking command in '/workspace/NewManArch/build/ik': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/ik -- -j16 -l16
+Invoked command in '/workspace/NewManArch/build/ik' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/ik -- -j16 -l16
+Invoking command in '/workspace/NewManArch/build/ik': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/ik
+Invoked command in '/workspace/NewManArch/build/ik' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/ik

@@ -1,0 +1,33 @@
+[0.021s] Invoking command in '/workspace/NewManArch/build/manager': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy LD_LIBRARY_PATH=/workspace/NewManArch/install/action_interfaces/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib PYTHONPATH=/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /workspace/NewManArch/build/manager -- -j16 -l16
+[0.058s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.340s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.371s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.382s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.397s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.416s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.497s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.499s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.582s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.671s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.689s] -- Found action_interfaces: 0.0.0 (/workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake)
+[0.759s] -- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[0.779s] [31mCMake Error at CMakeLists.txt:14 (find_package):
+[0.779s]   By not providing "Findaction_msg.cmake" in CMAKE_MODULE_PATH this project
+[0.779s]   has asked CMake to find a package configuration file provided by
+[0.779s]   "action_msg", but CMake did not find one.
+[0.779s] 
+[0.779s]   Could not find a package configuration file provided by "action_msg" with
+[0.779s]   any of the following names:
+[0.779s] 
+[0.779s]     action_msgConfig.cmake
+[0.780s]     action_msg-config.cmake
+[0.780s] 
+[0.780s]   Add the installation prefix of "action_msg" to CMAKE_PREFIX_PATH or set
+[0.780s]   "action_msg_DIR" to a directory containing one of the above files.  If
+[0.780s]   "action_msg" provides a separate development package or SDK, be sure it has
+[0.780s]   been installed.
+[0.780s] 
+[0.780s] [0m
+[0.780s] -- Configuring incomplete, errors occurred!
+[0.784s] gmake: *** [Makefile:267: cmake_check_build_system] Error 1
+[0.787s] Invoked command in '/workspace/NewManArch/build/manager' returned '2': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy LD_LIBRARY_PATH=/workspace/NewManArch/install/action_interfaces/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib PYTHONPATH=/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /workspace/NewManArch/build/manager -- -j16 -l16

@@ -1,0 +1,34 @@
+[0.024s] Invoking command in '/workspace/NewManArch/build/main_server_cpp': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy PYTHONPATH=/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /workspace/NewManArch/build/main_server_cpp -- -j16 -l16
+[0.075s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.438s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.476s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.496s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.516s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.542s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.655s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.658s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.786s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.907s] -- Found action_msgs: 2.0.3 (/opt/ros/jazzy/share/action_msgs/cmake)
+[0.965s] -- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[0.979s] -- Found action_interfaces: 0.0.0 (/workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake)
+[1.012s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.046s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.226s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.226s] -- Configured cppcheck include dirs: 
+[1.226s] -- Configured cppcheck exclude dirs and/or files: 
+[1.227s] -- Added test 'lint_cmake' to check CMake code style
+[1.228s] -- Added test 'uncrustify' to check C / C++ code style
+[1.228s] -- Configured uncrustify additional arguments: 
+[1.229s] -- Added test 'xmllint' to check XML markup files
+[1.231s] -- Configuring done (1.2s)
+[1.254s] -- Generating done (0.0s)
+[1.261s] -- Build files have been written to: /workspace/NewManArch/build/main_server_cpp
+[1.360s] [ 50%] [32mBuilding CXX object CMakeFiles/server_cpp.dir/src/server.cpp.o[0m
+[1.862s] [01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:17:10:[m[K [01;31m[Kfatal error: [m[Kstd_msgs/msg: No such file or directory
+[1.862s]    17 | #include [01;31m[K"std_msgs/msg"[m[K
+[1.862s]       |          [01;31m[K^~~~~~~~~~~~~~[m[K
+[1.863s] compilation terminated.
+[1.905s] gmake[2]: *** [CMakeFiles/server_cpp.dir/build.make:76: CMakeFiles/server_cpp.dir/src/server.cpp.o] Error 1
+[1.906s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/server_cpp.dir/all] Error 2
+[1.907s] gmake: *** [Makefile:146: all] Error 2
+[1.911s] Invoked command in '/workspace/NewManArch/build/main_server_cpp' returned '2': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/solver_manager:/opt/ros/jazzy PYTHONPATH=/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /workspace/NewManArch/build/main_server_cpp -- -j16 -l16

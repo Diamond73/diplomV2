@@ -1,0 +1,10 @@
+[0.081s] Invoking command in '/workspace/NewManArch/build/manager': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/manager -- -j16 -l16
+[0.178s] [ 50%] [32mBuilding CXX object CMakeFiles/manager.dir/src/manager.cpp.o[0m
+[0.524s] [01m[K/workspace/NewManArch/src/manager/src/manager.cpp:10:10:[m[K [01;31m[Kfatal error: [m[Klifecycle_msgs/srv/change_state.hpp: No such file or directory
+[0.525s]    10 | #include [01;31m[K<lifecycle_msgs/srv/change_state.hpp>[m[K
+[0.525s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.525s] compilation terminated.
+[0.567s] gmake[2]: *** [CMakeFiles/manager.dir/build.make:76: CMakeFiles/manager.dir/src/manager.cpp.o] Error 1
+[0.568s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/manager.dir/all] Error 2
+[0.569s] gmake: *** [Makefile:146: all] Error 2
+[0.574s] Invoked command in '/workspace/NewManArch/build/manager' returned '2': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/manager -- -j16 -l16

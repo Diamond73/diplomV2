@@ -1,0 +1,8 @@
+[01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:[m[K In lambda function:
+[01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:82:21:[m[K [01;31m[Kerror: [m[K‘[01m[KpubAng__[m[K’ was not declared in this scope; did you mean ‘[01m[KpubAng_[m[K’?
+   82 |                     [01;31m[KpubAng__[m[K->publish(msg);
+      |                     [01;31m[K^~~~~~~~[m[K
+      |                     [32m[KpubAng_[m[K
+gmake[2]: *** [CMakeFiles/server_cpp.dir/build.make:76: CMakeFiles/server_cpp.dir/src/server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/server_cpp.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

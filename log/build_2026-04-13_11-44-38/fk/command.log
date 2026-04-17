@@ -1,0 +1,2 @@
+Invoking command in '/workspace/NewManArch/build/fk': /usr/bin/cmake /workspace/NewManArch/src/fk -DCMAKE_INSTALL_PREFIX=/workspace/NewManArch/install/fk
+Invoked command in '/workspace/NewManArch/build/fk' returned '1': /usr/bin/cmake /workspace/NewManArch/src/fk -DCMAKE_INSTALL_PREFIX=/workspace/NewManArch/install/fk

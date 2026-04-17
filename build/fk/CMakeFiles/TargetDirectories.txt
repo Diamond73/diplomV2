@@ -1,0 +1,11 @@
+/workspace/NewManArch/build/fk/CMakeFiles/uninstall.dir
+/workspace/NewManArch/build/fk/CMakeFiles/fk_uninstall.dir
+/workspace/NewManArch/build/fk/CMakeFiles/fk_matrix.dir
+/workspace/NewManArch/build/fk/CMakeFiles/fk_matrix2.dir
+/workspace/NewManArch/build/fk/CMakeFiles/test.dir
+/workspace/NewManArch/build/fk/CMakeFiles/edit_cache.dir
+/workspace/NewManArch/build/fk/CMakeFiles/rebuild_cache.dir
+/workspace/NewManArch/build/fk/CMakeFiles/list_install_components.dir
+/workspace/NewManArch/build/fk/CMakeFiles/install.dir
+/workspace/NewManArch/build/fk/CMakeFiles/install/local.dir
+/workspace/NewManArch/build/fk/CMakeFiles/install/strip.dir

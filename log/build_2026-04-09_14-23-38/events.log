@@ -1,0 +1,120 @@
+[0.000000] (-) TimerEvent: {}
+[0.000269] (-) JobUnselected: {'identifier': 'action_interfaces'}
+[0.000312] (-) JobUnselected: {'identifier': 'main_server_cpp'}
+[0.000351] (controll_client_cpp) JobQueued: {'identifier': 'controll_client_cpp', 'dependencies': OrderedDict({'action_interfaces': '/workspace/NewManArch/install/action_interfaces'})}
+[0.000780] (controll_client_cpp) JobStarted: {'identifier': 'controll_client_cpp'}
+[0.017581] (controll_client_cpp) JobProgress: {'identifier': 'controll_client_cpp', 'progress': 'cmake'}
+[0.018017] (controll_client_cpp) JobProgress: {'identifier': 'controll_client_cpp', 'progress': 'build'}
+[0.019094] (controll_client_cpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspace/NewManArch/build/controll_client_cpp', '--', '-j16', '-l16'], 'cwd': '/workspace/NewManArch/build/controll_client_cpp', 'env': OrderedDict({'HOSTNAME': '64813fd68ac0', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspace/NewManArch/install/action_interfaces/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/workspace/NewManArch/src', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/NewManArch/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/NewManArch/build/controll_client_cpp', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy'}), 'shell': False}
+[0.062929] (controll_client_cpp) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099685] (-) TimerEvent: {}
+[0.199990] (-) TimerEvent: {}
+[0.300366] (-) TimerEvent: {}
+[0.321581] (controll_client_cpp) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.352134] (controll_client_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.362973] (controll_client_cpp) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.376663] (controll_client_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.392844] (controll_client_cpp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.400578] (-) TimerEvent: {}
+[0.473720] (controll_client_cpp) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.475439] (controll_client_cpp) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.500811] (-) TimerEvent: {}
+[0.558964] (controll_client_cpp) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.601046] (-) TimerEvent: {}
+[0.649366] (controll_client_cpp) StdoutLine: {'line': b'-- Found action_msgs: 2.0.3 (/opt/ros/jazzy/share/action_msgs/cmake)\n'}
+[0.686254] (controll_client_cpp) StdoutLine: {'line': b'-- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)\n'}
+[0.698261] (controll_client_cpp) StdoutLine: {'line': b'-- Found action_interfaces: 0.0.0 (/workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake)\n'}
+[0.701214] (-) TimerEvent: {}
+[0.728007] (controll_client_cpp) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[0.801419] (-) TimerEvent: {}
+[0.849642] (controll_client_cpp) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.850046] (controll_client_cpp) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/workspace/NewManArch/src/controll_client_cpp/include>\n'}
+[0.850257] (controll_client_cpp) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.850986] (controll_client_cpp) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.852580] (controll_client_cpp) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.852961] (controll_client_cpp) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.853294] (controll_client_cpp) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.854614] (controll_client_cpp) StdoutLine: {'line': b'-- Configuring done (0.8s)\n'}
+[0.874867] (controll_client_cpp) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[0.881165] (controll_client_cpp) StdoutLine: {'line': b'-- Build files have been written to: /workspace/NewManArch/build/controll_client_cpp\n'}
+[0.901658] (-) TimerEvent: {}
+[0.941335] (controll_client_cpp) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/controll-client.dir/src/controll-client.cpp.o\x1b[0m\n'}
+[1.001910] (-) TimerEvent: {}
+[1.102275] (-) TimerEvent: {}
+[1.202757] (-) TimerEvent: {}
+[1.303340] (-) TimerEvent: {}
+[1.403762] (-) TimerEvent: {}
+[1.504087] (-) TimerEvent: {}
+[1.604496] (-) TimerEvent: {}
+[1.704889] (-) TimerEvent: {}
+[1.805282] (-) TimerEvent: {}
+[1.905593] (-) TimerEvent: {}
+[2.006008] (-) TimerEvent: {}
+[2.106417] (-) TimerEvent: {}
+[2.206809] (-) TimerEvent: {}
+[2.307227] (-) TimerEvent: {}
+[2.407619] (-) TimerEvent: {}
+[2.508007] (-) TimerEvent: {}
+[2.608416] (-) TimerEvent: {}
+[2.708830] (-) TimerEvent: {}
+[2.809212] (-) TimerEvent: {}
+[2.909506] (-) TimerEvent: {}
+[3.009920] (-) TimerEvent: {}
+[3.110332] (-) TimerEvent: {}
+[3.210737] (-) TimerEvent: {}
+[3.311111] (-) TimerEvent: {}
+[3.411503] (-) TimerEvent: {}
+[3.511870] (-) TimerEvent: {}
+[3.612238] (-) TimerEvent: {}
+[3.640469] (controll_client_cpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:4\x1b[m\x1b[K:\n'}
+[3.640897] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[3.641008] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:45:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 is not a class member\n'}
+[3.641100] (controll_client_cpp) StderrLine: {'line': b'   45 |         RCLCPP_INFO(this->\x1b[01;31m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(), "Goal accepted");\n'}
+[3.641198] (controll_client_cpp) StderrLine: {'line': b'      |                           \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.641282] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:45:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 is not a class member\n'}
+[3.641358] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:45:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[3.641434] (controll_client_cpp) StderrLine: {'line': b'   45 |         \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(this->rclcpp::get_logger(), "Goal accepted");\n'}
+[3.641510] (controll_client_cpp) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.641587] (controll_client_cpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K:\n'}
+[3.641661] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:45:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 is not a class member\n'}
+[3.641733] (controll_client_cpp) StderrLine: {'line': b'   45 |         RCLCPP_INFO(this->\x1b[01;31m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(), "Goal accepted");\n'}
+[3.641804] (controll_client_cpp) StderrLine: {'line': b'      |                           \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.641876] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:45:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 is not a class member\n'}
+[3.641948] (controll_client_cpp) StderrLine: {'line': b'   45 |         RCLCPP_INFO(this->\x1b[01;31m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(), "Goal accepted");\n'}
+[3.642022] (controll_client_cpp) StderrLine: {'line': b'      |                           \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.645053] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[3.645285] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:55:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 is not a class member\n'}
+[3.645388] (controll_client_cpp) StderrLine: {'line': b'   55 |             RCLCPP_INFO(this->\x1b[01;31m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(), "UUID %s", uuid_str.str().c_str());\n'}
+[3.645475] (controll_client_cpp) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.645558] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:55:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 is not a class member\n'}
+[3.645642] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:55:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[3.645729] (controll_client_cpp) StderrLine: {'line': b'   55 |             \x1b[01;31m\x1b[KRCLCPP_INFO\x1b[m\x1b[K(this->rclcpp::get_logger(), "UUID %s", uuid_str.str().c_str());\n'}
+[3.645809] (controll_client_cpp) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.646044] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:55:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 is not a class member\n'}
+[3.646249] (controll_client_cpp) StderrLine: {'line': b'   55 |             RCLCPP_INFO(this->\x1b[01;31m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(), "UUID %s", uuid_str.str().c_str());\n'}
+[3.646344] (controll_client_cpp) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.646426] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:55:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp::get_logger\x1b[m\x1b[K\xe2\x80\x99 is not a class member\n'}
+[3.646506] (controll_client_cpp) StderrLine: {'line': b'   55 |             RCLCPP_INFO(this->\x1b[01;31m\x1b[Krclcpp\x1b[m\x1b[K::get_logger(), "UUID %s", uuid_str.str().c_str());\n'}
+[3.646583] (controll_client_cpp) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.649245] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[3.649440] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:59:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kenumeration value \xe2\x80\x98\x1b[01m\x1b[KUNKNOWN\x1b[m\x1b[K\xe2\x80\x99 not handled in switch [\x1b[01;35m\x1b[K-Wswitch\x1b[m\x1b[K]\n'}
+[3.649537] (controll_client_cpp) StderrLine: {'line': b'   59 |     switch \x1b[01;35m\x1b[K(\x1b[m\x1b[Kresult.code) {\n'}
+[3.649618] (controll_client_cpp) StderrLine: {'line': b'      |            \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[3.712445] (-) TimerEvent: {}
+[3.812740] (-) TimerEvent: {}
+[3.913113] (-) TimerEvent: {}
+[4.013534] (-) TimerEvent: {}
+[4.113909] (-) TimerEvent: {}
+[4.214289] (-) TimerEvent: {}
+[4.314655] (-) TimerEvent: {}
+[4.415025] (-) TimerEvent: {}
+[4.515514] (-) TimerEvent: {}
+[4.615885] (-) TimerEvent: {}
+[4.716251] (-) TimerEvent: {}
+[4.794622] (controll_client_cpp) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/controll-client.dir/build.make:76: CMakeFiles/controll-client.dir/src/controll-client.cpp.o] Error 1\n'}
+[4.795148] (controll_client_cpp) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/controll-client.dir/all] Error 2\n'}
+[4.795670] (controll_client_cpp) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[4.799427] (controll_client_cpp) CommandEnded: {'returncode': 2}
+[4.815294] (controll_client_cpp) JobEnded: {'identifier': 'controll_client_cpp', 'rc': 2}
+[4.816317] (-) TimerEvent: {}
+[4.826147] (-) EventReactorShutdown: {}

@@ -1,0 +1,2 @@
+Invoking command in '/workspace/NewManArch/build/fk': /usr/bin/cmake --build /workspace/NewManArch/build/fk -- -j16 -l16
+Invoked command in '/workspace/NewManArch/build/fk' returned '2': /usr/bin/cmake --build /workspace/NewManArch/build/fk -- -j16 -l16

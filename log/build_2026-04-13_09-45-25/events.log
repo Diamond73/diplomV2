@@ -1,0 +1,9 @@
+[0.000000] (-) TimerEvent: {}
+[0.000508] (-) JobUnselected: {'identifier': 'action_interfaces'}
+[0.000551] (-) JobUnselected: {'identifier': 'controll_client_cpp'}
+[0.000578] (-) JobUnselected: {'identifier': 'controller'}
+[0.000597] (-) JobUnselected: {'identifier': 'ik'}
+[0.000613] (-) JobUnselected: {'identifier': 'main_server_cpp'}
+[0.000629] (-) JobUnselected: {'identifier': 'solver_manager'}
+[0.000643] (-) JobUnselected: {'identifier': 'solver_manager'}
+[0.001435] (-) EventReactorShutdown: {}

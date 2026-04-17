@@ -1,0 +1,112 @@
+[0.000000] (-) TimerEvent: {}
+[0.002664] (-) JobUnselected: {'identifier': 'action_interfaces'}
+[0.002882] (-) JobUnselected: {'identifier': 'config_manager'}
+[0.002977] (-) JobUnselected: {'identifier': 'controll_client_cpp'}
+[0.003054] (-) JobUnselected: {'identifier': 'controller'}
+[0.003119] (-) JobUnselected: {'identifier': 'ik'}
+[0.003179] (-) JobUnselected: {'identifier': 'main_server_cpp'}
+[0.003248] (-) JobUnselected: {'identifier': 'solver_manager'}
+[0.003313] (fk) JobQueued: {'identifier': 'fk', 'dependencies': OrderedDict()}
+[0.003391] (fk) JobStarted: {'identifier': 'fk'}
+[0.018630] (fk) JobProgress: {'identifier': 'fk', 'progress': 'cmake'}
+[0.020305] (fk) JobProgress: {'identifier': 'fk', 'progress': 'build'}
+[0.021991] (fk) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspace/NewManArch/build/fk', '--', '-j16', '-l16'], 'cwd': '/workspace/NewManArch/build/fk', 'env': OrderedDict({'HOSTNAME': 'cd3d0f58458e', 'SHLVL': '1', 'HOME': '/root', 'OLDPWD': '/workspace', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'TERM': 'xterm', 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'PWD': '/workspace/NewManArch/build/fk', 'LC_ALL': 'C.UTF-8', 'COLCON': '1'}), 'shell': False}
+[0.099113] (-) TimerEvent: {}
+[0.138339] (fk) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/fk_matrix.dir/src/fk_matrix.cpp.o\x1b[0m\n'}
+[0.199277] (-) TimerEvent: {}
+[0.299805] (-) TimerEvent: {}
+[0.400349] (-) TimerEvent: {}
+[0.500911] (-) TimerEvent: {}
+[0.601408] (-) TimerEvent: {}
+[0.701950] (-) TimerEvent: {}
+[0.802515] (-) TimerEvent: {}
+[0.903052] (-) TimerEvent: {}
+[1.003585] (-) TimerEvent: {}
+[1.104100] (-) TimerEvent: {}
+[1.204592] (-) TimerEvent: {}
+[1.305202] (-) TimerEvent: {}
+[1.405708] (-) TimerEvent: {}
+[1.506229] (-) TimerEvent: {}
+[1.606880] (-) TimerEvent: {}
+[1.707478] (-) TimerEvent: {}
+[1.807996] (-) TimerEvent: {}
+[1.908509] (-) TimerEvent: {}
+[2.009071] (-) TimerEvent: {}
+[2.109727] (-) TimerEvent: {}
+[2.210188] (-) TimerEvent: {}
+[2.310600] (-) TimerEvent: {}
+[2.411105] (-) TimerEvent: {}
+[2.511651] (-) TimerEvent: {}
+[2.612206] (-) TimerEvent: {}
+[2.712622] (-) TimerEvent: {}
+[2.813145] (-) TimerEvent: {}
+[2.913601] (-) TimerEvent: {}
+[3.014116] (-) TimerEvent: {}
+[3.114577] (-) TimerEvent: {}
+[3.215034] (-) TimerEvent: {}
+[3.315461] (-) TimerEvent: {}
+[3.415978] (-) TimerEvent: {}
+[3.516414] (-) TimerEvent: {}
+[3.616921] (-) TimerEvent: {}
+[3.717397] (-) TimerEvent: {}
+[3.818023] (-) TimerEvent: {}
+[3.918541] (-) TimerEvent: {}
+[4.019013] (-) TimerEvent: {}
+[4.119494] (-) TimerEvent: {}
+[4.220110] (-) TimerEvent: {}
+[4.320616] (-) TimerEvent: {}
+[4.421083] (-) TimerEvent: {}
+[4.521556] (-) TimerEvent: {}
+[4.621987] (-) TimerEvent: {}
+[4.722401] (-) TimerEvent: {}
+[4.822909] (-) TimerEvent: {}
+[4.923507] (-) TimerEvent: {}
+[5.024110] (-) TimerEvent: {}
+[5.124713] (-) TimerEvent: {}
+[5.225252] (-) TimerEvent: {}
+[5.325813] (-) TimerEvent: {}
+[5.426484] (-) TimerEvent: {}
+[5.527186] (-) TimerEvent: {}
+[5.627755] (-) TimerEvent: {}
+[5.728534] (-) TimerEvent: {}
+[5.829216] (-) TimerEvent: {}
+[5.929958] (-) TimerEvent: {}
+[6.030646] (-) TimerEvent: {}
+[6.131410] (-) TimerEvent: {}
+[6.232157] (-) TimerEvent: {}
+[6.332991] (-) TimerEvent: {}
+[6.433659] (-) TimerEvent: {}
+[6.534596] (-) TimerEvent: {}
+[6.635232] (-) TimerEvent: {}
+[6.735938] (-) TimerEvent: {}
+[6.830042] (fk) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable fk_matrix\x1b[0m\n'}
+[6.836075] (-) TimerEvent: {}
+[6.936745] (-) TimerEvent: {}
+[7.037330] (-) TimerEvent: {}
+[7.137922] (-) TimerEvent: {}
+[7.142133] (fk) StdoutLine: {'line': b'[100%] Built target fk_matrix\n'}
+[7.187462] (fk) CommandEnded: {'returncode': 0}
+[7.189540] (fk) JobProgress: {'identifier': 'fk', 'progress': 'install'}
+[7.215972] (fk) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspace/NewManArch/build/fk'], 'cwd': '/workspace/NewManArch/build/fk', 'env': OrderedDict({'HOSTNAME': 'cd3d0f58458e', 'SHLVL': '1', 'HOME': '/root', 'OLDPWD': '/workspace', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'TERM': 'xterm', 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'PWD': '/workspace/NewManArch/build/fk', 'LC_ALL': 'C.UTF-8', 'COLCON': '1'}), 'shell': False}
+[7.235350] (fk) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.236005] (fk) StdoutLine: {'line': b'-- Installing: /workspace/NewManArch/install/fk/lib/fk/fk_matrix\n'}
+[7.237224] (fk) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/fk/lib/fk/fk_matrix" to ""\n'}
+[7.237958] (-) TimerEvent: {}
+[7.238379] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/package_run_dependencies/fk\n'}
+[7.239043] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/parent_prefix_path/fk\n'}
+[7.239594] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.sh\n'}
+[7.239961] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.dsv\n'}
+[7.240249] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.sh\n'}
+[7.240515] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.dsv\n'}
+[7.240797] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.bash\n'}
+[7.241084] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.sh\n'}
+[7.241323] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.zsh\n'}
+[7.241564] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.dsv\n'}
+[7.241973] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/package.dsv\n'}
+[7.242541] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/packages/fk\n'}
+[7.242788] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig.cmake\n'}
+[7.243184] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig-version.cmake\n'}
+[7.243433] (fk) StdoutLine: {'line': b'-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/package.xml\n'}
+[7.244592] (fk) CommandEnded: {'returncode': 0}
+[7.294253] (fk) JobEnded: {'identifier': 'fk', 'rc': 0}
+[7.297240] (-) EventReactorShutdown: {}

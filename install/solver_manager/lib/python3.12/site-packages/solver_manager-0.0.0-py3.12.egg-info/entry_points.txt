@@ -1,0 +1,2 @@
+[console_scripts]
+manager_node = solver_manager.manager_node:main

@@ -1,0 +1,60 @@
+[0.031s] Invoking command in '/workspace/NewManArch/build/manager': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/manager -- -j16 -l16
+[0.077s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.438s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.481s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.496s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.518s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.543s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.652s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.654s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.752s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.858s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.875s] -- Found action_interfaces: 0.0.0 (/workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake)
+[0.952s] -- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[1.010s] -- Found lifecycle_msgs: 2.0.3 (/opt/ros/jazzy/share/lifecycle_msgs/cmake)
+[1.049s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.189s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.189s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/workspace/NewManArch/src/manager/include>
+[1.190s] -- Configured cppcheck exclude dirs and/or files: 
+[1.190s] -- Added test 'lint_cmake' to check CMake code style
+[1.192s] -- Added test 'uncrustify' to check C / C++ code style
+[1.192s] -- Configured uncrustify additional arguments: 
+[1.193s] -- Added test 'xmllint' to check XML markup files
+[1.194s] -- Configuring done (1.1s)
+[1.218s] -- Generating done (0.0s)
+[1.225s] -- Build files have been written to: /workspace/NewManArch/build/manager
+[1.278s] [ 50%] [32mBuilding CXX object CMakeFiles/manager.dir/src/manager.cpp.o[0m
+[4.267s] [01m[K/workspace/NewManArch/src/manager/src/manager.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse manager::[01;32m[Khandle_goal[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<action_interfaces::action::Messages2_Goal_<std::allocator<void> > >)[m[K’:
+[4.267s] [01m[K/workspace/NewManArch/src/manager/src/manager.cpp:17:124:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.267s]    17 |     rclcpp_action::GoalResponse handle_goal(const rclcpp_action::GoalUUID &uuid, [01;35m[Kconst std::shared_ptr<message_type::Goal> goal[m[K){
+[4.267s]       |                                                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[4.269s] [01m[K/workspace/NewManArch/src/manager/src/manager.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[4.269s] [01m[K/workspace/NewManArch/src/manager/src/manager.cpp:32:14:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargc[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.269s]    32 | int main([01;35m[Kint argc[m[K, char ** argv)
+[4.269s]       |          [01;35m[K~~~~^~~~[m[K
+[4.269s] [01m[K/workspace/NewManArch/src/manager/src/manager.cpp:32:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargv[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+[4.269s]    32 | int main(int argc, [01;35m[Kchar ** argv[m[K)
+[4.269s]       |                    [01;35m[K~~~~~~~~^~~~[m[K
+[5.211s] [100%] [32m[1mLinking CXX executable manager[0m
+[5.711s] [100%] Built target manager
+[5.755s] Invoked command in '/workspace/NewManArch/build/manager' returned '0': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/manager -- -j16 -l16
+[5.771s] Invoking command in '/workspace/NewManArch/build/manager': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/manager
+[5.786s] -- Install configuration: ""
+[5.801s] -- Installing: /workspace/NewManArch/install/manager/lib/manager/manager
+[5.802s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/manager/lib/manager/manager" to ""
+[5.802s] -- Installing: /workspace/NewManArch/install/manager/share/ament_index/resource_index/package_run_dependencies/manager
+[5.802s] -- Installing: /workspace/NewManArch/install/manager/share/ament_index/resource_index/parent_prefix_path/manager
+[5.803s] -- Up-to-date: /workspace/NewManArch/install/manager/share/manager/environment/ament_prefix_path.sh
+[5.803s] -- Up-to-date: /workspace/NewManArch/install/manager/share/manager/environment/ament_prefix_path.dsv
+[5.804s] -- Up-to-date: /workspace/NewManArch/install/manager/share/manager/environment/path.sh
+[5.804s] -- Up-to-date: /workspace/NewManArch/install/manager/share/manager/environment/path.dsv
+[5.804s] -- Up-to-date: /workspace/NewManArch/install/manager/share/manager/local_setup.bash
+[5.804s] -- Up-to-date: /workspace/NewManArch/install/manager/share/manager/local_setup.sh
+[5.804s] -- Up-to-date: /workspace/NewManArch/install/manager/share/manager/local_setup.zsh
+[5.804s] -- Up-to-date: /workspace/NewManArch/install/manager/share/manager/local_setup.dsv
+[5.805s] -- Installing: /workspace/NewManArch/install/manager/share/manager/package.dsv
+[5.805s] -- Up-to-date: /workspace/NewManArch/install/manager/share/ament_index/resource_index/packages/manager
+[5.805s] -- Up-to-date: /workspace/NewManArch/install/manager/share/manager/cmake/managerConfig.cmake
+[5.805s] -- Up-to-date: /workspace/NewManArch/install/manager/share/manager/cmake/managerConfig-version.cmake
+[5.805s] -- Installing: /workspace/NewManArch/install/manager/share/manager/package.xml
+[5.807s] Invoked command in '/workspace/NewManArch/build/manager' returned '0': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/manager

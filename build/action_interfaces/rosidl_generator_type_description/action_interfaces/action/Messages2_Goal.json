@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "action_interfaces/action/Messages2_Goal",
+      "fields": [
+        {
+          "name": "calc_node",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "input",
+          "type": {
+            "type_id": 155,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "action_interfaces/action/Messages2_Goal",
+      "hash_string": "RIHS01_ccba80f996e1aa2982193f0a7ecf774c6bbb575c9a89db4a0bcfe6d753c65f17"
+    }
+  ]
+}

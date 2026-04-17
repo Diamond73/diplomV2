@@ -1,0 +1,2 @@
+[console_scripts]
+config_manager = config_manager.config_manager:main

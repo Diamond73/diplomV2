@@ -1,0 +1,39 @@
+[1.145s] Invoking command in '/workspace/NewManArch/src/config_manager': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/ik:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp PYTHONPATH=/workspace/NewManArch/build/config_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/NewManArch/install/config_manager/lib/python3.12/site-packages:/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/config_manager build --build-base /workspace/NewManArch/build/config_manager/build install --record /workspace/NewManArch/build/config_manager/install.log --single-version-externally-managed install_data
+[1.516s] running egg_info
+[1.516s] creating ../../build/config_manager/config_manager.egg-info
+[1.537s] writing ../../build/config_manager/config_manager.egg-info/PKG-INFO
+[1.537s] writing dependency_links to ../../build/config_manager/config_manager.egg-info/dependency_links.txt
+[1.538s] writing entry points to ../../build/config_manager/config_manager.egg-info/entry_points.txt
+[1.538s] writing requirements to ../../build/config_manager/config_manager.egg-info/requires.txt
+[1.538s] writing top-level names to ../../build/config_manager/config_manager.egg-info/top_level.txt
+[1.538s] writing manifest file '../../build/config_manager/config_manager.egg-info/SOURCES.txt'
+[1.577s] reading manifest file '../../build/config_manager/config_manager.egg-info/SOURCES.txt'
+[1.578s] writing manifest file '../../build/config_manager/config_manager.egg-info/SOURCES.txt'
+[1.578s] running build
+[1.579s] running build_py
+[1.579s] creating /workspace/NewManArch/build/config_manager/build
+[1.579s] creating /workspace/NewManArch/build/config_manager/build/lib
+[1.579s] creating /workspace/NewManArch/build/config_manager/build/lib/config_manager
+[1.579s] copying config_manager/__init__.py -> /workspace/NewManArch/build/config_manager/build/lib/config_manager
+[1.579s] copying config_manager/config_manager.py -> /workspace/NewManArch/build/config_manager/build/lib/config_manager
+[1.579s] running install
+[1.590s] running install_lib
+[1.609s] creating /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager
+[1.609s] copying /workspace/NewManArch/build/config_manager/build/lib/config_manager/__init__.py -> /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager
+[1.610s] copying /workspace/NewManArch/build/config_manager/build/lib/config_manager/config_manager.py -> /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager
+[1.611s] byte-compiling /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager/__init__.py to __init__.cpython-312.pyc
+[1.611s] byte-compiling /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager/config_manager.py to config_manager.cpython-312.pyc
+[1.613s] running install_data
+[1.613s] creating /workspace/NewManArch/install/config_manager/share/ament_index
+[1.613s] creating /workspace/NewManArch/install/config_manager/share/ament_index/resource_index
+[1.613s] creating /workspace/NewManArch/install/config_manager/share/ament_index/resource_index/packages
+[1.613s] copying resource/config_manager -> /workspace/NewManArch/install/config_manager/share/ament_index/resource_index/packages
+[1.613s] copying package.xml -> /workspace/NewManArch/install/config_manager/share/config_manager
+[1.614s] creating /workspace/NewManArch/install/config_manager/share/config_manager/config
+[1.614s] running install_egg_info
+[1.639s] Copying ../../build/config_manager/config_manager.egg-info to /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager-0.0.0-py3.12.egg-info
+[1.640s] running install_scripts
+[1.782s] Installing config_manager script to /workspace/NewManArch/install/config_manager/lib/config_manager
+[1.783s] Installing manager_node script to /workspace/NewManArch/install/config_manager/lib/config_manager
+[1.783s] writing list of installed files to '/workspace/NewManArch/build/config_manager/install.log'
+[1.833s] Invoked command in '/workspace/NewManArch/src/config_manager' returned '0': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/manager:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/ik:/workspace/NewManArch/install/controller:/workspace/NewManArch/install/controll_client_cpp PYTHONPATH=/workspace/NewManArch/build/config_manager/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/NewManArch/install/config_manager/lib/python3.12/site-packages:/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/workspace/NewManArch/install/solver_manager/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/config_manager build --build-base /workspace/NewManArch/build/config_manager/build install --record /workspace/NewManArch/build/config_manager/install.log --single-version-externally-managed install_data

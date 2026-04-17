@@ -1,0 +1,58 @@
+[0.018s] Invoking command in '/workspace/NewManArch/build/main_server_cpp': /usr/bin/cmake /workspace/NewManArch/src/main_server_cpp -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/workspace/NewManArch/install/main_server_cpp
+[0.041s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.308s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.341s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.351s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.365s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.382s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.474s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.476s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.566s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.660s] -- Found action_msgs: 2.0.3 (/opt/ros/jazzy/share/action_msgs/cmake)
+[0.697s] -- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[0.710s] -- Found action_interfaces: 0.0.0 (/workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake)
+[0.737s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.830s] Error parsing '/workspace/NewManArch/src/main_server_cpp/package.xml':
+[0.830s] Traceback (most recent call last):
+[0.830s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 610, in parse_package_string
+[0.830s]     root = dom.parseString(data)
+[0.830s]            ^^^^^^^^^^^^^^^^^^^^^
+[0.830s]   File "/usr/lib/python3.12/xml/dom/minidom.py", line 1995, in parseString
+[0.830s]     return expatbuilder.parseString(string)
+[0.830s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0.830s]   File "/usr/lib/python3.12/xml/dom/expatbuilder.py", line 922, in parseString
+[0.830s]     return builder.parseString(string)
+[0.830s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0.831s]   File "/usr/lib/python3.12/xml/dom/expatbuilder.py", line 220, in parseString
+[0.831s]     parser.Parse(string, True)
+[0.831s] xml.parsers.expat.ExpatError: mismatched tag: line 16, column 27
+[0.831s] 
+[0.831s] During handling of the above exception, another exception occurred:
+[0.831s] 
+[0.831s] Traceback (most recent call last):
+[0.831s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>
+[0.831s]     main()
+[0.831s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main
+[0.831s]     raise e
+[0.831s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main
+[0.831s]     package = parse_package_string(
+[0.831s]               ^^^^^^^^^^^^^^^^^^^^^
+[0.831s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 612, in parse_package_string
+[0.831s]     raise InvalidPackage('The manifest contains invalid XML:\n%s' % ex, filename)
+[0.832s] catkin_pkg.package.InvalidPackage: Error(s) in package '/workspace/NewManArch/src/main_server_cpp/package.xml':
+[0.832s] The manifest contains invalid XML:
+[0.832s] mismatched tag: line 16, column 27
+[0.847s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[0.847s]   execute_process(/usr/bin/python3
+[0.847s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[0.847s]   /workspace/NewManArch/src/main_server_cpp/package.xml
+[0.847s]   /workspace/NewManArch/build/main_server_cpp/ament_cmake_core/package.cmake)
+[0.847s]   returned error code 1
+[0.847s] Call Stack (most recent call first):
+[0.847s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[0.848s]   /opt/ros/jazzy/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)
+[0.848s]   CMakeLists.txt:26 (ament_lint_auto_find_test_dependencies)
+[0.848s] 
+[0.848s] [0m
+[0.848s] -- Configuring incomplete, errors occurred!
+[0.855s] Invoked command in '/workspace/NewManArch/build/main_server_cpp' returned '1': /usr/bin/cmake /workspace/NewManArch/src/main_server_cpp -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/workspace/NewManArch/install/main_server_cpp

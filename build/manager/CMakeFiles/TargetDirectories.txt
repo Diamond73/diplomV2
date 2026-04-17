@@ -1,0 +1,10 @@
+/workspace/NewManArch/build/manager/CMakeFiles/uninstall.dir
+/workspace/NewManArch/build/manager/CMakeFiles/manager_uninstall.dir
+/workspace/NewManArch/build/manager/CMakeFiles/manager.dir
+/workspace/NewManArch/build/manager/CMakeFiles/test.dir
+/workspace/NewManArch/build/manager/CMakeFiles/edit_cache.dir
+/workspace/NewManArch/build/manager/CMakeFiles/rebuild_cache.dir
+/workspace/NewManArch/build/manager/CMakeFiles/list_install_components.dir
+/workspace/NewManArch/build/manager/CMakeFiles/install.dir
+/workspace/NewManArch/build/manager/CMakeFiles/install/local.dir
+/workspace/NewManArch/build/manager/CMakeFiles/install/strip.dir

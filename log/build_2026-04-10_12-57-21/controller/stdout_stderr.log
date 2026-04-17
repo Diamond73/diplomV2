@@ -1,0 +1,28 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/keyboard.dir/src/keyboard.cpp.o[0m
+[01m[K/workspace/NewManArch/src/controller/src/keyboard.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[01m[K/workspace/NewManArch/src/controller/src/keyboard.cpp:40:14:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargc[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   40 | int main([01;35m[Kint argc[m[K, char ** argv)
+      |          [01;35m[K~~~~^~~~[m[K
+[01m[K/workspace/NewManArch/src/controller/src/keyboard.cpp:40:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargv[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   40 | int main(int argc, [01;35m[Kchar ** argv[m[K)
+      |                    [01;35m[K~~~~~~~~^~~~[m[K
+[100%] [32m[1mLinking CXX executable keyboard[0m
+[100%] Built target keyboard
+-- Install configuration: ""
+-- Installing: /workspace/NewManArch/install/controller/lib/controller/keyboard
+-- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/controller/lib/controller/keyboard" to ""
+-- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/package_run_dependencies/controller
+-- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/parent_prefix_path/controller
+-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/ament_prefix_path.sh
+-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/ament_prefix_path.dsv
+-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/path.sh
+-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/environment/path.dsv
+-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.bash
+-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.sh
+-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.zsh
+-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/local_setup.dsv
+-- Installing: /workspace/NewManArch/install/controller/share/controller/package.dsv
+-- Up-to-date: /workspace/NewManArch/install/controller/share/ament_index/resource_index/packages/controller
+-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/cmake/controllerConfig.cmake
+-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/cmake/controllerConfig-version.cmake
+-- Up-to-date: /workspace/NewManArch/install/controller/share/controller/package.xml

@@ -1,0 +1,102 @@
+[0.000000] (-) TimerEvent: {}
+[0.000356] (-) JobUnselected: {'identifier': 'action_interfaces'}
+[0.000420] (-) JobUnselected: {'identifier': 'controller'}
+[0.000463] (-) JobUnselected: {'identifier': 'main_server_cpp'}
+[0.000516] (controll_client_cpp) JobQueued: {'identifier': 'controll_client_cpp', 'dependencies': OrderedDict({'action_interfaces': '/workspace/NewManArch/install/action_interfaces'})}
+[0.000571] (controll_client_cpp) JobStarted: {'identifier': 'controll_client_cpp'}
+[0.023735] (controll_client_cpp) JobProgress: {'identifier': 'controll_client_cpp', 'progress': 'cmake'}
+[0.026686] (controll_client_cpp) JobProgress: {'identifier': 'controll_client_cpp', 'progress': 'build'}
+[0.027129] (controll_client_cpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspace/NewManArch/build/controll_client_cpp', '--', '-j16', '-l16'], 'cwd': '/workspace/NewManArch/build/controll_client_cpp', 'env': OrderedDict({'HOSTNAME': '3815997fdd02', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/workspace/NewManArch/install/action_interfaces/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/workspace', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/workspace/NewManArch/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/workspace/NewManArch/install/action_interfaces:/opt/ros/jazzy', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/NewManArch/build/controll_client_cpp', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/NewManArch/install/action_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy'}), 'shell': False}
+[0.098484] (-) TimerEvent: {}
+[0.148769] (controll_client_cpp) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/controll-client.dir/src/controll-client.cpp.o\x1b[0m\n'}
+[0.198730] (-) TimerEvent: {}
+[0.299104] (-) TimerEvent: {}
+[0.399498] (-) TimerEvent: {}
+[0.499977] (-) TimerEvent: {}
+[0.600416] (-) TimerEvent: {}
+[0.700891] (-) TimerEvent: {}
+[0.801340] (-) TimerEvent: {}
+[0.901790] (-) TimerEvent: {}
+[1.002317] (-) TimerEvent: {}
+[1.102791] (-) TimerEvent: {}
+[1.203199] (-) TimerEvent: {}
+[1.303739] (-) TimerEvent: {}
+[1.404102] (-) TimerEvent: {}
+[1.504509] (-) TimerEvent: {}
+[1.604953] (-) TimerEvent: {}
+[1.705625] (-) TimerEvent: {}
+[1.806189] (-) TimerEvent: {}
+[1.906867] (-) TimerEvent: {}
+[2.007304] (-) TimerEvent: {}
+[2.107855] (-) TimerEvent: {}
+[2.208403] (-) TimerEvent: {}
+[2.308898] (-) TimerEvent: {}
+[2.409396] (-) TimerEvent: {}
+[2.509878] (-) TimerEvent: {}
+[2.610247] (-) TimerEvent: {}
+[2.710635] (-) TimerEvent: {}
+[2.811193] (-) TimerEvent: {}
+[2.911613] (-) TimerEvent: {}
+[3.012011] (-) TimerEvent: {}
+[3.112396] (-) TimerEvent: {}
+[3.212885] (-) TimerEvent: {}
+[3.313243] (-) TimerEvent: {}
+[3.413670] (-) TimerEvent: {}
+[3.514095] (-) TimerEvent: {}
+[3.614469] (-) TimerEvent: {}
+[3.714855] (-) TimerEvent: {}
+[3.815277] (-) TimerEvent: {}
+[3.915746] (-) TimerEvent: {}
+[4.016285] (-) TimerEvent: {}
+[4.116720] (-) TimerEvent: {}
+[4.217163] (-) TimerEvent: {}
+[4.219767] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid controllClient::\x1b[01;32m\x1b[Ksend_goal\x1b[m\x1b[K(std_msgs::msg::Int16)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.220042] (controll_client_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:84:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ktimer_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Ktimer_t\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.220157] (controll_client_cpp) StderrLine: {'line': b'   84 |     \x1b[01;31m\x1b[Ktimer_\x1b[m\x1b[K->cancel();\n'}
+[4.220243] (controll_client_cpp) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.220329] (controll_client_cpp) StderrLine: {'line': b'      |     \x1b[32m\x1b[Ktimer_t\x1b[m\x1b[K\n'}
+[4.317326] (-) TimerEvent: {}
+[4.417720] (-) TimerEvent: {}
+[4.518027] (-) TimerEvent: {}
+[4.618366] (-) TimerEvent: {}
+[4.718836] (-) TimerEvent: {}
+[4.819246] (-) TimerEvent: {}
+[4.919770] (-) TimerEvent: {}
+[5.020231] (-) TimerEvent: {}
+[5.120780] (-) TimerEvent: {}
+[5.221134] (-) TimerEvent: {}
+[5.321605] (-) TimerEvent: {}
+[5.422048] (-) TimerEvent: {}
+[5.522551] (-) TimerEvent: {}
+[5.622922] (-) TimerEvent: {}
+[5.723297] (-) TimerEvent: {}
+[5.823754] (-) TimerEvent: {}
+[5.924316] (-) TimerEvent: {}
+[6.024747] (-) TimerEvent: {}
+[6.125125] (-) TimerEvent: {}
+[6.225686] (-) TimerEvent: {}
+[6.326206] (-) TimerEvent: {}
+[6.426798] (-) TimerEvent: {}
+[6.527204] (-) TimerEvent: {}
+[6.627641] (-) TimerEvent: {}
+[6.728274] (-) TimerEvent: {}
+[6.828798] (-) TimerEvent: {}
+[6.929225] (-) TimerEvent: {}
+[7.029737] (-) TimerEvent: {}
+[7.130154] (-) TimerEvent: {}
+[7.230631] (-) TimerEvent: {}
+[7.330996] (-) TimerEvent: {}
+[7.431443] (-) TimerEvent: {}
+[7.531785] (-) TimerEvent: {}
+[7.632340] (-) TimerEvent: {}
+[7.732817] (-) TimerEvent: {}
+[7.833280] (-) TimerEvent: {}
+[7.933725] (-) TimerEvent: {}
+[8.034102] (-) TimerEvent: {}
+[8.133530] (controll_client_cpp) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/controll-client.dir/build.make:76: CMakeFiles/controll-client.dir/src/controll-client.cpp.o] Error 1\n'}
+[8.133957] (controll_client_cpp) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/controll-client.dir/all] Error 2\n'}
+[8.134081] (-) TimerEvent: {}
+[8.134427] (controll_client_cpp) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[8.138955] (controll_client_cpp) CommandEnded: {'returncode': 2}
+[8.162271] (controll_client_cpp) JobEnded: {'identifier': 'controll_client_cpp', 'rc': 2}
+[8.173090] (-) EventReactorShutdown: {}

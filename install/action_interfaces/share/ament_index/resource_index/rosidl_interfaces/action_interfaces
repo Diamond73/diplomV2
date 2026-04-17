@@ -1,0 +1,8 @@
+action/Messages.action
+action/Messages.idl
+action/Messages2.action
+action/Messages2.idl
+messages/SolverConfig.msg
+msg/SolverConfig.idl
+srv/SwitchSolver.idl
+srv/SwitchSolver.srv

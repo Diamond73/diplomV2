@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from action_interfaces/action/Messages2.action
+// generated code does not contain a copyright notice
+
+
+module action_interfaces {
+  module action {
+    struct Messages2_Goal {
+      string calc_node;
+
+      sequence<double> input;
+    };
+    struct Messages2_Result {
+      sequence<double> output;
+    };
+    struct Messages2_Feedback {
+      boolean erro;
+
+      int32 error_num;
+    };
+  };
+};

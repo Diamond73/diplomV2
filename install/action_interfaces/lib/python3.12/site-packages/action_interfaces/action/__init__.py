@@ -1,0 +1,14 @@
+from action_interfaces.action._messages import Messages  # noqa: F401
+from action_interfaces.action._messages import Messages_GetResult_Event  # noqa: F401
+from action_interfaces.action._messages import Messages_GetResult_Request  # noqa: F401
+from action_interfaces.action._messages import Messages_GetResult_Response  # noqa: F401
+from action_interfaces.action._messages import Messages_SendGoal_Event  # noqa: F401
+from action_interfaces.action._messages import Messages_SendGoal_Request  # noqa: F401
+from action_interfaces.action._messages import Messages_SendGoal_Response  # noqa: F401
+from action_interfaces.action._messages2 import Messages2  # noqa: F401
+from action_interfaces.action._messages2 import Messages2_GetResult_Event  # noqa: F401
+from action_interfaces.action._messages2 import Messages2_GetResult_Request  # noqa: F401
+from action_interfaces.action._messages2 import Messages2_GetResult_Response  # noqa: F401
+from action_interfaces.action._messages2 import Messages2_SendGoal_Event  # noqa: F401
+from action_interfaces.action._messages2 import Messages2_SendGoal_Request  # noqa: F401
+from action_interfaces.action._messages2 import Messages2_SendGoal_Response  # noqa: F401

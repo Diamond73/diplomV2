@@ -1,0 +1,4 @@
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:[m[K In constructor ‘[01m[KcontrollClient::[01;32m[KcontrollClient[m[K()[m[K’:
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:24:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Ktimer_callback[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+   24 |         auto [01;35m[Ktimer_callback[m[K = [this]() {
+      |              [01;35m[K^~~~~~~~~~~~~~[m[K

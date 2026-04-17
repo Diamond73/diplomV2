@@ -1,0 +1,37 @@
+running egg_info
+creating ../../build/config_manager/config_manager.egg-info
+writing ../../build/config_manager/config_manager.egg-info/PKG-INFO
+writing dependency_links to ../../build/config_manager/config_manager.egg-info/dependency_links.txt
+writing entry points to ../../build/config_manager/config_manager.egg-info/entry_points.txt
+writing requirements to ../../build/config_manager/config_manager.egg-info/requires.txt
+writing top-level names to ../../build/config_manager/config_manager.egg-info/top_level.txt
+writing manifest file '../../build/config_manager/config_manager.egg-info/SOURCES.txt'
+reading manifest file '../../build/config_manager/config_manager.egg-info/SOURCES.txt'
+writing manifest file '../../build/config_manager/config_manager.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /workspace/NewManArch/build/config_manager/build
+creating /workspace/NewManArch/build/config_manager/build/lib
+creating /workspace/NewManArch/build/config_manager/build/lib/config_manager
+copying config_manager/__init__.py -> /workspace/NewManArch/build/config_manager/build/lib/config_manager
+copying config_manager/config_manager.py -> /workspace/NewManArch/build/config_manager/build/lib/config_manager
+running install
+running install_lib
+creating /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager
+copying /workspace/NewManArch/build/config_manager/build/lib/config_manager/__init__.py -> /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager
+copying /workspace/NewManArch/build/config_manager/build/lib/config_manager/config_manager.py -> /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager
+byte-compiling /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager/__init__.py to __init__.cpython-312.pyc
+byte-compiling /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager/config_manager.py to config_manager.cpython-312.pyc
+running install_data
+creating /workspace/NewManArch/install/config_manager/share/ament_index
+creating /workspace/NewManArch/install/config_manager/share/ament_index/resource_index
+creating /workspace/NewManArch/install/config_manager/share/ament_index/resource_index/packages
+copying resource/config_manager -> /workspace/NewManArch/install/config_manager/share/ament_index/resource_index/packages
+copying package.xml -> /workspace/NewManArch/install/config_manager/share/config_manager
+creating /workspace/NewManArch/install/config_manager/share/config_manager/config
+running install_egg_info
+Copying ../../build/config_manager/config_manager.egg-info to /workspace/NewManArch/install/config_manager/lib/python3.12/site-packages/config_manager-0.0.0-py3.12.egg-info
+running install_scripts
+Installing config_manager script to /workspace/NewManArch/install/config_manager/lib/config_manager
+Installing manager_node script to /workspace/NewManArch/install/config_manager/lib/config_manager
+writing list of installed files to '/workspace/NewManArch/build/config_manager/install.log'

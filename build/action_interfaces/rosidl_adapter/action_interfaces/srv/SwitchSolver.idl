@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from action_interfaces/srv/SwitchSolver.srv
+// generated code does not contain a copyright notice
+
+
+module action_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "Запрос")
+    struct SwitchSolver_Request {
+      int16 type;
+
+      string package_name;
+
+      string executable_name;
+    };
+    @verbatim (language="comment", text=
+      "Ответ")
+    struct SwitchSolver_Response {
+      boolean success;
+
+      string message;
+
+      string active_solver;
+    };
+  };
+};

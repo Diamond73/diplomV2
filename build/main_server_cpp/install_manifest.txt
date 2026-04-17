@@ -1,0 +1,16 @@
+/workspace/NewManArch/install/main_server_cpp/lib/main_server_cpp/server_cpp
+/workspace/NewManArch/install/main_server_cpp/share/ament_index/resource_index/package_run_dependencies/main_server_cpp
+/workspace/NewManArch/install/main_server_cpp/share/ament_index/resource_index/parent_prefix_path/main_server_cpp
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/environment/ament_prefix_path.sh
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/environment/ament_prefix_path.dsv
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/environment/path.sh
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/environment/path.dsv
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/local_setup.bash
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/local_setup.sh
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/local_setup.zsh
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/local_setup.dsv
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/package.dsv
+/workspace/NewManArch/install/main_server_cpp/share/ament_index/resource_index/packages/main_server_cpp
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/cmake/main_server_cppConfig.cmake
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/cmake/main_server_cppConfig-version.cmake
+/workspace/NewManArch/install/main_server_cpp/share/main_server_cpp/package.xml

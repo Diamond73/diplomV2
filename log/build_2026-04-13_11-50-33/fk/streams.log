@@ -1,0 +1,22 @@
+[0.026s] Invoking command in '/workspace/NewManArch/build/fk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager /usr/bin/cmake --build /workspace/NewManArch/build/fk -- -j16 -l16
+[0.156s] [100%] Built target fk_matrix
+[0.180s] Invoked command in '/workspace/NewManArch/build/fk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager /usr/bin/cmake --build /workspace/NewManArch/build/fk -- -j16 -l16
+[0.198s] Invoking command in '/workspace/NewManArch/build/fk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager /usr/bin/cmake --install /workspace/NewManArch/build/fk
+[0.218s] -- Install configuration: ""
+[0.219s] -- Up-to-date: /workspace/NewManArch/install/fk/lib/fk/fk_matrix
+[0.219s] -- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/package_run_dependencies/fk
+[0.219s] -- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/parent_prefix_path/fk
+[0.220s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.sh
+[0.220s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.dsv
+[0.220s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.sh
+[0.220s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.dsv
+[0.220s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.bash
+[0.221s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.sh
+[0.221s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.zsh
+[0.221s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.dsv
+[0.221s] -- Installing: /workspace/NewManArch/install/fk/share/fk/package.dsv
+[0.221s] -- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/packages/fk
+[0.222s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig.cmake
+[0.222s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig-version.cmake
+[0.222s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/package.xml
+[0.226s] Invoked command in '/workspace/NewManArch/build/fk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager /usr/bin/cmake --install /workspace/NewManArch/build/fk

@@ -1,0 +1,9 @@
+{
+  "package_name": "action_interfaces",
+  "non_idl_tuples": [
+    "/workspace/NewManArch/src/action_interfaces:action/Messages.action",
+    "/workspace/NewManArch/src/action_interfaces:action/Messages2.action",
+    "/workspace/NewManArch/src/action_interfaces:srv/SwitchSolver.srv",
+    "/workspace/NewManArch/src/action_interfaces:messages/SolverConfig.msg"
+  ]
+}

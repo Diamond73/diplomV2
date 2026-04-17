@@ -1,0 +1,27 @@
+[0.023s] Invoking command in '/workspace/NewManArch/build/fk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/fk -- -j16 -l16
+[0.134s] [ 50%] Built target fk_matrix
+[0.148s] [ 75%] [32mBuilding CXX object CMakeFiles/fk_matrix2.dir/src/fk_matrix2.cpp.o[0m
+[14.674s] [100%] [32m[1mLinking CXX executable fk_matrix2[0m
+[15.159s] [100%] Built target fk_matrix2
+[15.201s] Invoked command in '/workspace/NewManArch/build/fk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/fk -- -j16 -l16
+[15.217s] Invoking command in '/workspace/NewManArch/build/fk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/fk
+[15.232s] -- Install configuration: ""
+[15.232s] -- Up-to-date: /workspace/NewManArch/install/fk/lib/fk/fk_matrix
+[15.233s] -- Installing: /workspace/NewManArch/install/fk/lib/fk/fk_matrix2
+[15.241s] -- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/fk/lib/fk/fk_matrix2" to ""
+[15.241s] -- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/package_run_dependencies/fk
+[15.241s] -- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/parent_prefix_path/fk
+[15.241s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.sh
+[15.241s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.dsv
+[15.242s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.sh
+[15.242s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.dsv
+[15.242s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.bash
+[15.242s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.sh
+[15.242s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.zsh
+[15.242s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.dsv
+[15.242s] -- Installing: /workspace/NewManArch/install/fk/share/fk/package.dsv
+[15.243s] -- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/packages/fk
+[15.243s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig.cmake
+[15.243s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig-version.cmake
+[15.243s] -- Up-to-date: /workspace/NewManArch/install/fk/share/fk/package.xml
+[15.245s] Invoked command in '/workspace/NewManArch/build/fk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/NewManArch/install/solver_manager:/workspace/NewManArch/install/config_manager:/opt/ros/jazzy /usr/bin/cmake --install /workspace/NewManArch/build/fk

@@ -1,0 +1,11 @@
+[0.028s] Invoking command in '/workspace/NewManArch/build/controll_client_cpp': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/controll_client_cpp -- -j16 -l16
+[0.149s] [ 50%] [32mBuilding CXX object CMakeFiles/controll-client.dir/src/controll-client.cpp.o[0m
+[4.219s] [01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:[m[K In member function ‘[01m[Kvoid controllClient::[01;32m[Ksend_goal[m[K(std_msgs::msg::Int16)[m[K’:
+[4.220s] [01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:84:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ktimer_[m[K’ was not declared in this scope; did you mean ‘[01m[Ktimer_t[m[K’?
+[4.220s]    84 |     [01;31m[Ktimer_[m[K->cancel();
+[4.220s]       |     [01;31m[K^~~~~~[m[K
+[4.220s]       |     [32m[Ktimer_t[m[K
+[8.133s] gmake[2]: *** [CMakeFiles/controll-client.dir/build.make:76: CMakeFiles/controll-client.dir/src/controll-client.cpp.o] Error 1
+[8.133s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/controll-client.dir/all] Error 2
+[8.134s] gmake: *** [Makefile:146: all] Error 2
+[8.139s] Invoked command in '/workspace/NewManArch/build/controll_client_cpp' returned '2': CMAKE_PREFIX_PATH=/workspace/NewManArch/install/action_interfaces:/workspace/NewManArch/install/main_server_cpp:/workspace/NewManArch/install/controll_client_cpp:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/controll_client_cpp -- -j16 -l16

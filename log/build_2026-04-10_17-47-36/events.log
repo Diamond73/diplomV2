@@ -1,0 +1,8 @@
+[0.000000] (-) TimerEvent: {}
+[0.001004] (-) JobUnselected: {'identifier': 'action_interfaces'}
+[0.001233] (-) JobUnselected: {'identifier': 'controller'}
+[0.001283] (-) JobUnselected: {'identifier': 'main_server_cpp'}
+[0.001355] (controll_client_cpp) JobQueued: {'identifier': 'controll_client_cpp', 'dependencies': OrderedDict({'action_interfaces': '/workspace/diplom/v2/NewManArch/install/action_interfaces'})}
+[0.001413] (controll_client_cpp) JobStarted: {'identifier': 'controll_client_cpp'}
+[0.081925] (controll_client_cpp) JobEnded: {'identifier': 'controll_client_cpp', 'rc': 1}
+[0.093072] (-) EventReactorShutdown: {}

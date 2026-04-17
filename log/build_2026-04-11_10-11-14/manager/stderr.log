@@ -1,0 +1,11 @@
+[01m[K/workspace/NewManArch/src/manager/src/manager.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse manager::[01;32m[Khandle_goal[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<action_interfaces::action::Messages2_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/workspace/NewManArch/src/manager/src/manager.cpp:17:124:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   17 |     rclcpp_action::GoalResponse handle_goal(const rclcpp_action::GoalUUID &uuid, [01;35m[Kconst std::shared_ptr<message_type::Goal> goal[m[K){
+      |                                                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/workspace/NewManArch/src/manager/src/manager.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[01m[K/workspace/NewManArch/src/manager/src/manager.cpp:32:14:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargc[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   32 | int main([01;35m[Kint argc[m[K, char ** argv)
+      |          [01;35m[K~~~~^~~~[m[K
+[01m[K/workspace/NewManArch/src/manager/src/manager.cpp:32:28:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kargv[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   32 | int main(int argc, [01;35m[Kchar ** argv[m[K)
+      |                    [01;35m[K~~~~~~~~^~~~[m[K

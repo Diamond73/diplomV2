@@ -1,0 +1,50 @@
+[0.025s] Invoking command in '/workspace/NewManArch/build/controll_client_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /workspace/NewManArch/src/controll_client_cpp -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/workspace/NewManArch/install/controll_client_cpp
+[0.123s] -- The C compiler identification is GNU 13.3.0
+[0.234s] -- The CXX compiler identification is GNU 13.3.0
+[0.264s] -- Detecting C compiler ABI info
+[0.432s] -- Detecting C compiler ABI info - done
+[0.449s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.450s] -- Detecting C compile features
+[0.450s] -- Detecting C compile features - done
+[0.469s] -- Detecting CXX compiler ABI info
+[0.645s] -- Detecting CXX compiler ABI info - done
+[0.662s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.663s] -- Detecting CXX compile features
+[0.664s] -- Detecting CXX compile features - done
+[0.668s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.881s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.074s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.131s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.151s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.174s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.203s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.340s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.344s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.474s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.502s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.547s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.672s] -- Found action_msgs: 2.0.3 (/opt/ros/jazzy/share/action_msgs/cmake)
+[1.727s] -- Found rclcpp_action: 28.1.16 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[1.746s] -- Found action_interfaces: 0.0.0 (/workspace/NewManArch/install/action_interfaces/share/action_interfaces/cmake)
+[1.784s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.970s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.970s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/workspace/NewManArch/src/controll_client_cpp/include>
+[1.970s] -- Configured cppcheck exclude dirs and/or files: 
+[1.971s] -- Added test 'lint_cmake' to check CMake code style
+[1.973s] -- Added test 'uncrustify' to check C / C++ code style
+[1.973s] -- Configured uncrustify additional arguments: 
+[1.974s] -- Added test 'xmllint' to check XML markup files
+[1.975s] -- Configuring done (1.9s)
+[1.996s] -- Generating done (0.0s)
+[2.002s] -- Build files have been written to: /workspace/NewManArch/build/controll_client_cpp
+[2.021s] Invoked command in '/workspace/NewManArch/build/controll_client_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /workspace/NewManArch/src/controll_client_cpp -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/workspace/NewManArch/install/controll_client_cpp
+[2.021s] Invoking command in '/workspace/NewManArch/build/controll_client_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/controll_client_cpp -- -j16 -l16
+[2.107s] [ 50%] [32mBuilding CXX object CMakeFiles/controll-client.dir/src/controll-client.cpp.o[0m
+[2.517s] [01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:4:10:[m[K [01;31m[Kfatal error: [m[Kaction_interfaces/action/action_interfaces.hpp: No such file or directory
+[2.517s]     4 | #include [01;31m[K"action_interfaces/action/action_interfaces.hpp"[m[K
+[2.517s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.517s] compilation terminated.
+[2.558s] gmake[2]: *** [CMakeFiles/controll-client.dir/build.make:76: CMakeFiles/controll-client.dir/src/controll-client.cpp.o] Error 1
+[2.558s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/controll-client.dir/all] Error 2
+[2.558s] gmake: *** [Makefile:146: all] Error 2
+[2.562s] Invoked command in '/workspace/NewManArch/build/controll_client_cpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/controll_client_cpp -- -j16 -l16

@@ -1,0 +1,8 @@
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:[m[K In member function ‘[01m[Kvoid controllClient::[01;32m[Ksend_goal[m[K(std_msgs::msg::Int16)[m[K’:
+[01m[K/workspace/NewManArch/src/controll_client_cpp/src/controll-client.cpp:84:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ktimer_[m[K’ was not declared in this scope; did you mean ‘[01m[Ktimer_t[m[K’?
+   84 |     [01;31m[Ktimer_[m[K->cancel();
+      |     [01;31m[K^~~~~~[m[K
+      |     [32m[Ktimer_t[m[K
+gmake[2]: *** [CMakeFiles/controll-client.dir/build.make:76: CMakeFiles/controll-client.dir/src/controll-client.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/controll-client.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

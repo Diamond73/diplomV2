@@ -1,0 +1,4 @@
+[01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse server::[01;32m[Khandle_goal[m[K(const rclcpp_action::GoalUUID&, std::shared_ptr<const action_interfaces::action::Messages_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/workspace/NewManArch/src/main_server_cpp/src/server.cpp:37:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   37 |         [01;35m[Kconst std::shared_ptr<const action_msgs::Goal> goal[m[K)
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K

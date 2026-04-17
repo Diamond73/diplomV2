@@ -1,0 +1,86 @@
+#include <cstdio>
+#include <memory>
+#include <rclcpp/logger.hpp>
+#include <rclcpp/logging.hpp>
+#include <rclcpp/node.hpp>
+#include <rclcpp/timer.hpp>
+#include <rclcpp/utilities.hpp>
+#include <rclcpp_action/client.hpp>
+#include <rclcpp_action/create_client.hpp>
+#include <sstream>
+#include "rclcpp/rclcpp.hpp"
+#include "rclcpp_action/rclcpp_action.hpp"
+#include "action_interfaces/action/messages.hpp"
+
+
+class controllClient : public rclcpp::Node {
+private:
+    rclcpp_action::Client<action_interfaces::action::Messages>::SharedPtr client_;
+    rclcpp::TimerBase::SharedPtr timer_;
+public:
+    controllClient(): Node("controllClient") {
+        client_= rclcpp_action::create_client<action_interfaces::action::Messages>(this, "solver");
+        auto timer_callback = [this]() {
+        this->send_goal(1);
+        };
+        timer_ = this->create_wall_timer(std::chrono::milliseconds(500), timer_callback);
+    }
+    void send_goal(int a) {
+    using namespace std::placeholders;
+    if(!client_->wait_for_action_server()) {
+        RCLCPP_ERROR(this->get_logger(), "ERROR SERVER IS NOT AVAILABLE");
+        rclcpp::shutdown();
+    }
+    auto goal_msg = action_interfaces::action::Messages::Goal();
+    goal_msg.command = a;
+    RCLCPP_INFO(this->get_logger(), "SEND %d", a);
+    
+
+    rclcpp_action::Client<action_interfaces::action::Messages>::SendGoalOptions send_goal_options;
+    send_goal_options.goal_response_callback = [this]
+        (std::shared_ptr<rclcpp_action::ClientGoalHandle<action_interfaces::action::Messages>> goal_handle) {
+        if(!goal_handle) {
+        RCLCPP_ERROR(this->get_logger(), "ERROR");
+        } else {
+        RCLCPP_INFO(this->get_logger(), "Goal accepted");
+        }
+        };
+    send_goal_options.feedback_callback = [this]
+        (std::shared_ptr<rclcpp_action::ClientGoalHandle<action_interfaces::action::Messages>> goal_handle, const std::shared_ptr<const action_interfaces::action::Messages::Feedback> feedback) {
+            std::ostringstream uuid_str;
+            const auto& goal_id = goal_handle->get_goal_id();
+            for(const auto& byte : goal_id) {
+            uuid_str<<std::hex <<static_cast<int>(byte);
+            }
+            RCLCPP_INFO(this->get_logger(), "UUID %s", uuid_str.str().c_str());
+            RCLCPP_INFO(this->get_logger(), "feedback %d", feedback->error);
+        };
+    send_goal_options.result_callback = [this](const rclcpp_action::ClientGoalHandle<action_interfaces::action::Messages>::WrappedResult& result) {
+    switch (result.code) {
+        case rclcpp_action::ResultCode::SUCCEEDED:
+            RCLCPP_INFO(this->get_logger(), "res %f", result.result->action[0]);
+            break;
+        case rclcpp_action::ResultCode::ABORTED:
+            RCLCPP_ERROR(this->get_logger(), "ABORTED");
+            break;
+        case rclcpp_action::ResultCode::CANCELED:
+            RCLCPP_ERROR(this->get_logger(), "CANCEL");
+            break;
+        default:
+            RCLCPP_ERROR(this->get_logger(), "I don't know");
+            break;
+    }
+    rclcpp::shutdown();
+    };
+    client_->async_send_goal(goal_msg, send_goal_options);
+    timer_->cancel();
+    }
+};
+
+int main(int argc, char** argv) {
+    rclcpp::init(argc, argv);
+    rclcpp::spin(std::make_shared<controllClient>());
+    rclcpp::shutdown();
+    return 0;
+}
+

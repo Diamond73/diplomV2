@@ -1,0 +1,10 @@
+[0.017s] Invoking command in '/workspace/NewManArch/build/manager': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/manager -- -j16 -l16
+[0.093s] [ 50%] [32mBuilding CXX object CMakeFiles/manager.dir/src/manager.cpp.o[0m
+[0.370s] [01m[K/workspace/NewManArch/src/manager/src/manager.cpp:3:10:[m[K [01;31m[Kfatal error: [m[Kaction_interfaces/action/messages.hpp: No such file or directory
+[0.370s]     3 | #include [01;31m[K"action_interfaces/action/messages.hpp"[m[K
+[0.371s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.371s] compilation terminated.
+[0.410s] gmake[2]: *** [CMakeFiles/manager.dir/build.make:76: CMakeFiles/manager.dir/src/manager.cpp.o] Error 1
+[0.411s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/manager.dir/all] Error 2
+[0.411s] gmake: *** [Makefile:146: all] Error 2
+[0.416s] Invoked command in '/workspace/NewManArch/build/manager' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /workspace/NewManArch/build/manager -- -j16 -l16

@@ -1,0 +1,23 @@
+[ 50%] Built target fk_matrix
+[ 75%] [32mBuilding CXX object CMakeFiles/fk_matrix2.dir/src/fk_matrix2.cpp.o[0m
+[100%] [32m[1mLinking CXX executable fk_matrix2[0m
+[100%] Built target fk_matrix2
+-- Install configuration: ""
+-- Up-to-date: /workspace/NewManArch/install/fk/lib/fk/fk_matrix
+-- Installing: /workspace/NewManArch/install/fk/lib/fk/fk_matrix2
+-- Set non-toolchain portion of runtime path of "/workspace/NewManArch/install/fk/lib/fk/fk_matrix2" to ""
+-- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/package_run_dependencies/fk
+-- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/parent_prefix_path/fk
+-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.sh
+-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/ament_prefix_path.dsv
+-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.sh
+-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/environment/path.dsv
+-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.bash
+-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.sh
+-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.zsh
+-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/local_setup.dsv
+-- Installing: /workspace/NewManArch/install/fk/share/fk/package.dsv
+-- Up-to-date: /workspace/NewManArch/install/fk/share/ament_index/resource_index/packages/fk
+-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig.cmake
+-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/cmake/fkConfig-version.cmake
+-- Up-to-date: /workspace/NewManArch/install/fk/share/fk/package.xml

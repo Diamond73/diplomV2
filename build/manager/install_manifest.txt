@@ -1,0 +1,16 @@
+/workspace/NewManArch/install/manager/lib/manager/manager
+/workspace/NewManArch/install/manager/share/ament_index/resource_index/package_run_dependencies/manager
+/workspace/NewManArch/install/manager/share/ament_index/resource_index/parent_prefix_path/manager
+/workspace/NewManArch/install/manager/share/manager/environment/ament_prefix_path.sh
+/workspace/NewManArch/install/manager/share/manager/environment/ament_prefix_path.dsv
+/workspace/NewManArch/install/manager/share/manager/environment/path.sh
+/workspace/NewManArch/install/manager/share/manager/environment/path.dsv
+/workspace/NewManArch/install/manager/share/manager/local_setup.bash
+/workspace/NewManArch/install/manager/share/manager/local_setup.sh
+/workspace/NewManArch/install/manager/share/manager/local_setup.zsh
+/workspace/NewManArch/install/manager/share/manager/local_setup.dsv
+/workspace/NewManArch/install/manager/share/manager/package.dsv
+/workspace/NewManArch/install/manager/share/ament_index/resource_index/packages/manager
+/workspace/NewManArch/install/manager/share/manager/cmake/managerConfig.cmake
+/workspace/NewManArch/install/manager/share/manager/cmake/managerConfig-version.cmake
+/workspace/NewManArch/install/manager/share/manager/package.xml
